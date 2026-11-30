@@ -5,26 +5,30 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+
   <!-- Standard SEO -->
   <title>Thoriq Putra Belligan's Portfolio</title>
-  <meta name="description" content="The official portfolio of Thoriq Putra Belligan, also known online as thoriqpb. Instrumentation & Control Engineering student at Universitas Gadjah Mada.">
-  <meta name="keywords" content="thoriqpb, Thoriq Putra Belligan, Thoriq, Instrumentation, Control Engineering, UGM, Portfolio">
+  <meta name="description"
+    content="The official portfolio of Thoriq Putra Belligan, also known online as thoriqpb. Instrumentation & Control Engineering student at Universitas Gadjah Mada.">
+  <meta name="keywords"
+    content="thoriqpb, Thoriq Putra Belligan, Thoriq, Instrumentation, Control Engineering, UGM, Portfolio">
   <meta name="author" content="Thoriq Putra Belligan">
-  
+
   <!-- Open Graph Tags (For WhatsApp, LinkedIn, Facebook) -->
   <meta property="og:title" content="Thoriq Putra Belligan (thoriqpb)">
-  <meta property="og:description" content="Official portfolio of thoriqpb - Instrumentation & Control Engineering student at UGM specializing in robotics, automation, and control systems.">
+  <meta property="og:description"
+    content="Official portfolio of thoriqpb - Instrumentation & Control Engineering student at UGM specializing in robotics, automation, and control systems.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://thoriqpb.is-a.dev/">
   <meta property="og:image" content="https://thoriqpb.is-a.dev/assets/images/preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  
+
   <!-- Twitter Card (Good for X/Twitter) -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Thoriq Putra Belligan (thoriqpb)">
-  <meta name="twitter:description" content="Official portfolio of thoriqpb - Instrumentation & Control Engineering student at UGM.">
+  <meta name="twitter:description"
+    content="Official portfolio of thoriqpb - Instrumentation & Control Engineering student at UGM.">
   <meta name="twitter:image" content="https://thoriqpb.is-a.dev/assets/images/preview.png">
 
   <!-- Favicon -->
@@ -42,43 +46,34 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
 
-    <!-- Structured Data for Search Engines -->
+  <!-- Structured Data for Search Engines -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Thoriq Putra Belligan",
-    "alternateName": "thoriqpb",
-    "url": "https://thoriqpb.is-a.dev/",
-    "jobTitle": "Instrumentation & Control Engineer",
-    "alumniOf": {
-      "@type": "EducationalOrganization",
-      "name": "Universitas Gadjah Mada"
-    },
-    "sameAs": [
-      "https://github.com/thoriqpb",
-      "https://www.linkedin.com/in/thoriqpb",
-      "https://medium.com/@thoriqpb",
-      "https://instagram.com/thoriqpb"
-    ]
-  }
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Thoriq Putra Belligan",
+      "alternateName": "thoriqpb",
+      "url": "https://thoriqpb.is-a.dev/",
+      "jobTitle": "Instrumentation & Control Engineer",
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Universitas Gadjah Mada"
+      },
+      "sameAs": [
+        "https://github.com/thoriqpb",
+        "https://www.linkedin.com/in/thoriqpb",
+        "https://medium.com/@thoriqpb",
+        "https://instagram.com/thoriqpb"
+      ]
+    }
   </script>
 
 </head>
 
 <body>
-  <!-- Add this as the first child of <body> for the Vanta background -->
   <div id="vanta-bg" style="position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:-1;"></div>
 
-  <!--
-    - #MAIN
-  -->
-
   <main>
-
-    <!--
-      - #SIDEBAR
-    -->
 
     <aside class="sidebar" data-sidebar>
 
@@ -93,39 +88,29 @@
 
           <p class="title">Instrumentation & Control Engineering Student</p>
         </div>
-<!-- 
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button> -->
 
       </div>
 
-            <div class="sidebar-info_more">
+      <div class="sidebar-info_more">
 
         <div class="separator"></div>
 
-        <!-- New Action Buttons replacing the Email box -->
         <div class="sidebar-actions">
           <a href="#portfolio" class="action-btn" onclick="
-            event.preventDefault(); 
-            // 1. Switch to the Portfolio tab
-            document.querySelectorAll('[data-nav-link]')[2].click(); 
-            
-            // 2. Wait 250ms for the tab to fully render, then click ONLY the desktop 'Projects' button
-            setTimeout(() => { 
-              const desktopProjectsBtn = document.querySelectorAll('[data-filter-btn]')[1];
-              if (desktopProjectsBtn) {
-                desktopProjectsBtn.click(); 
-              }
-            }, 250);
+          event.preventDefault();
+          document.querySelectorAll('[data-nav-link]')[2].click();
+
+          setTimeout(() => {
+          const desktopProjectsBtn = document.querySelectorAll('[data-filter-btn]')[1];
+          if (desktopProjectsBtn) {
+          desktopProjectsBtn.click();
+          }
+          }, 250);
           ">
             <ion-icon name="folder-open-outline"></ion-icon>
             <span>Explore Projects</span>
           </a>
-          
-          <!-- Update the href below to point to your actual PDF file path -->
+
           <button class="action-btn" onclick="openResumePreview()">
             <ion-icon name="document-text-outline"></ion-icon>
             <span>View Resume</span>
@@ -134,7 +119,6 @@
 
         <div class="separator"></div>
 
-        <!-- Social List with Email added at the bottom -->
         <ul class="social-list">
 
           <li class="social-item">
@@ -150,18 +134,19 @@
           </li>
 
           <li class="social-item">
-            <a href="https://www.linkedin.com/in/thoriqpb" class="social-link" target="_blank" rel="me noopener" title="LinkedIn">
+            <a href="https://www.linkedin.com/in/thoriqpb" class="social-link" target="_blank" rel="me noopener"
+              title="LinkedIn">
               <ion-icon name="logo-linkedin"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
-            <a href="https://instagram.com/thoriqpb" class="social-link" target="_blank" rel="me noopener" title="Instagram">
+            <a href="https://instagram.com/thoriqpb" class="social-link" target="_blank" rel="me noopener"
+              title="Instagram">
               <ion-icon name="logo-instagram"></ion-icon>
             </a>
           </li>
 
-          <!-- Moved Email Icon here -->
           <li class="social-item">
             <a href="mailto:thoriqputrabelligan@mail.ugm.ac.id" class="social-link" rel="me noopener" title="Email">
               <ion-icon name="mail-outline"></ion-icon>
@@ -174,19 +159,7 @@
 
     </aside>
 
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
     <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
 
       <nav class="navbar">
 
@@ -208,21 +181,9 @@
             <button class="navbar-link" data-nav-link>Blog</button>
           </li>
 
-          <!-- <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li> -->
-
         </ul>
 
       </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
 
       <article class="about  active" data-page="about">
 
@@ -230,26 +191,14 @@
           <h2 class="h2 article-title">About me</h2>
         </header>
 
-
         <section class="about-text">
           <p>
-            Final-year <strong>Instrumentation &amp; Control Engineering</strong> student at <strong>Universitas Gadjah Mada</strong> (GPA 3.85/4.00) and <strong>ESDM Level 3</strong> certified electrical technician. Experienced in Oil &amp; Gas field instrumentation, Honeywell Experion PKS, gas turbine operations, and embedded PCB design.
+            Final-year <strong>Instrumentation &amp; Control Engineering</strong> student at <strong>Universitas Gadjah
+              Mada</strong> (GPA 3.85/4.00) and <strong>ESDM Level 3</strong> certified electrical technician.
+            Experienced in Oil &amp; Gas field instrumentation, Honeywell Experion PKS, gas turbine operations, and
+            embedded PCB design.
           </p>
         </section>
-
-          <!-- <p>
-            I have hands-on experience with programming languages such as Python, C, and C++, and I'm proficient in tools like MATLAB, KiCad, and SolidWorks for system design, simulation, and modeling.
-          </p>
-
-          <p>
-            As a fast learner with a deep curiosity for innovation and technology, I thrive in both independent and collaborative environments. I'm also a strong communicator and a dedicated team player, always eager to take on new challenges and expand my skillset.
-          </p> -->
-
-
-
-        <!--
-          - service
-        -->
 
         <section class="service">
 
@@ -267,7 +216,8 @@
                 <h4 class="h4 service-item-title">Instrumentation &amp; Control</h4>
 
                 <p class="service-item-text">
-                  Transmitter calibration, field valve maintenance, and DCS process monitoring for Oil &amp; Gas operations.
+                  Transmitter calibration, field valve maintenance, and DCS process monitoring for Oil &amp; Gas
+                  operations.
                 </p>
               </div>
 
@@ -283,7 +233,8 @@
                 <h4 class="h4 service-item-title">Electronics &amp; Embedded Systems</h4>
 
                 <p class="service-item-text">
-                  Custom PCB design, C/C++ &amp; Python firmware, and microcontroller integration for robotics and instrumentation.
+                  Custom PCB design, C/C++ &amp; Python firmware, and microcontroller integration for robotics and
+                  instrumentation.
                 </p>
               </div>
 
@@ -292,114 +243,6 @@
           </ul>
 
         </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-        <!-- <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">Testimonials</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Daniel lewis</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-2.png" alt="Jessica miller" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Jessica miller</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-3.png" alt="Emily evans" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Emily evans</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-4.png" alt="Henry william" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Henry william</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
-        </section> -->
-
-
-        <!--
-          - testimonials modal
-        -->
 
         <div class="modal-container" data-modal-container>
 
@@ -440,11 +283,6 @@
           </section>
 
         </div>
-
-
-        <!--
-          - clients
-        -->
 
         <section class="clients">
           <h3 class="h3 clients-title">Experience, Education & Affiliations</h3>
@@ -498,17 +336,12 @@
         </section>
       </article>
 
-      <!--
-        - #RESUME
-      -->
-
       <article class="resume" data-page="resume">
 
         <header>
           <h2 class="h2 article-title">Resume</h2>
         </header>
 
-        <!-- CERTIFICATIONS -->
         <section class="timeline">
           <div class="title-wrapper">
             <div class="icon-box">
@@ -521,24 +354,26 @@
             <li class="timeline-item">
               <h4 class="h4 timeline-item-title">Sertifikat Kompetensi Tenaga Teknik Ketenagalistrikan</h4>
               <span>Issued Oct 2026 · Expires Oct 2029</span>
-              
+
               <p class="timeline-text">
                 <strong>Ministry of Energy and Mineral Resources (ESDM) — Republik Indonesia</strong><br>
                 <em>Low-Voltage Engineering and Electrical and Instrumentation Engineering (EIE)</em>
               </p>
-              
+
               <ul class="point-list" style="margin-top: 10px;">
-                <li><strong>Profession:</strong> Pelaksana Utama, Ketua Grup Pengoperasian Pemanfaatan Tegangan Rendah</li>
+                <li><strong>Profession:</strong> Pelaksana Utama, Ketua Grup Pengoperasian Pemanfaatan Tegangan Rendah
+                </li>
               </ul>
 
               <div class="timeline-images">
-                <img src="./assets/images/lowvoltagecertification.jpeg" alt="ESDM Low Voltage Certification" class="resume-thumb" data-caption="Sertifikat Kompetensi Tenaga Teknik Ketenagalistrikan (ESDM)" data-full="./assets/images/lowvoltagecertification.jpeg">
+                <img src="./assets/images/lowvoltagecertification.jpeg" alt="ESDM Low Voltage Certification"
+                  class="resume-thumb" data-caption="Sertifikat Kompetensi Tenaga Teknik Ketenagalistrikan (ESDM)"
+                  data-full="./assets/images/lowvoltagecertification.jpeg">
               </div>
             </li>
           </ol>
         </section>
 
-        <!-- WORK EXPERIENCE -->
         <section class="timeline">
 
           <div class="title-wrapper">
@@ -548,7 +383,7 @@
 
             <h3 class="h3">Work Experience</h3>
           </div>
-          
+
           <ol class="timeline-list">
             <li class="timeline-item">
               <h4 class="h4 timeline-item-title">PT Miconos - Yogyakarta</h4>
@@ -559,8 +394,13 @@
                 equipment for the pre-adoption stage.
               </p>
               <div class="timeline-images">
-                <img src="./assets/images/miconos.jpeg" alt="Tissue Processor Comparison Result" class="resume-thumb" data-caption="Comparison of the tissue processor results with the manual method at Universitas Gadjah Mada's biology lab." data-full="./assets/images/miconos.jpeg">
-                <img src="./assets/images/tissueProcessor.jpeg" alt="Tissue Processor Electrical Setup" class="resume-thumb" data-caption="Setting up the tissue processor electrical system during a testing trial at the Medicine Faculty, Universitas Negeri Yogyakarta." data-full="./assets/images/tissueProcessor.jpeg">
+                <img src="./assets/images/miconos.jpeg" alt="Tissue Processor Comparison Result" class="resume-thumb"
+                  data-caption="Comparison of the tissue processor results with the manual method at Universitas Gadjah Mada's biology lab."
+                  data-full="./assets/images/miconos.jpeg">
+                <img src="./assets/images/tissueProcessor.jpeg" alt="Tissue Processor Electrical Setup"
+                  class="resume-thumb"
+                  data-caption="Setting up the tissue processor electrical system during a testing trial at the Medicine Faculty, Universitas Negeri Yogyakarta."
+                  data-full="./assets/images/tissueProcessor.jpeg">
               </div>
             </li>
 
@@ -573,11 +413,14 @@
                 to stable NGL production and safe plant operations.
               </p>
               <div class="timeline-images">
-                <img src="./assets/images/PSGAS1.jpeg" alt="PGN Solution site" class="resume-thumb" data-caption="Repair pneumatic actuator valve" data-full="./assets/images/PSGAS1.jpeg">
-                <img src="./assets/images/PSGAS2.jpeg" alt="Team working" class="resume-thumb" data-caption="Modifying fuel gas heater starting inline tubing" data-full="./assets/images/PSGAS2.jpeg">
+                <img src="./assets/images/PSGAS1.jpeg" alt="PGN Solution site" class="resume-thumb"
+                  data-caption="Repair pneumatic actuator valve" data-full="./assets/images/PSGAS1.jpeg">
+                <img src="./assets/images/PSGAS2.jpeg" alt="Team working" class="resume-thumb"
+                  data-caption="Modifying fuel gas heater starting inline tubing"
+                  data-full="./assets/images/PSGAS2.jpeg">
               </div>
             </li>
-            
+
             <li class="timeline-item">
               <h4 class="h4 timeline-item-title">PGAS Solution - South Sumatera</h4>
               <span>July — December 2025</span>
@@ -588,16 +431,19 @@
                 monitoring via Honeywell systems.
               </p>
               <div class="timeline-images">
-                <img src="./assets/images/GTCP.jpg" alt="PGN Solution site" class="resume-thumb" data-caption="Operation and Maintenance team at compressor station Pagar Dewa" data-full="./assets/images/GTCP.jpg">
-                <img src="./assets/images/validating.jpg" alt="Team working" class="resume-thumb" data-caption="Daily activity: Validating Yokogawa pressure transmitter" data-full="./assets/images/validating.jpg">
+                <img src="./assets/images/GTCP.jpg" alt="PGN Solution site" class="resume-thumb"
+                  data-caption="Operation and Maintenance team at compressor station Pagar Dewa"
+                  data-full="./assets/images/GTCP.jpg">
+                <img src="./assets/images/validating.jpg" alt="Team working" class="resume-thumb"
+                  data-caption="Daily activity: Validating Yokogawa pressure transmitter"
+                  data-full="./assets/images/validating.jpg">
               </div>
             </li>
 
           </ol>
-          
+
         </section>
 
-        <!-- EDUCATION -->
         <section class="timeline">
 
           <div class="title-wrapper">
@@ -623,7 +469,6 @@
 
         </section>
 
-        <!-- VOLUNTEERING (New Section) -->
         <section class="timeline">
 
           <div class="title-wrapper">
@@ -637,15 +482,25 @@
           <ol class="timeline-list">
 
             <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">KKN-PPM UGM (Jerowaru Berseru) - Jerowaru, Lombok Timur, Nusa Tenggara Barat</h4>
+              <h4 class="h4 timeline-item-title">KKN-PPM UGM (Jerowaru Berseru) - Jerowaru, Lombok Timur, Nusa Tenggara
+                Barat</h4>
               <span>June — August 2026 · Science &amp; Technology Cluster Coordinator</span>
               <p class="timeline-text">
-                Coordinated science and technology community empowerment programs across Seriwe and Sekaroh Villages in East Lombok. Designed and installed a solar-powered agricultural light trap for eco-friendly pest management, upgraded wireless network infrastructure for village office workstations, and facilitated digital literacy initiatives for local residents.
+                Coordinated science and technology community empowerment programs across Seriwe and Sekaroh Villages in
+                East Lombok. Designed and installed a solar-powered agricultural light trap for eco-friendly pest
+                management, upgraded wireless network infrastructure for village office workstations, and facilitated
+                digital literacy initiatives for local residents.
               </p>
 
               <div class="timeline-images">
-                <img src="./assets/images/LightTrap.jpeg" alt="Solar-Powered Light Trap in Seriwe Village" class="resume-thumb" data-caption="Installation of a solar-powered light trap to support agricultural pest control in Seriwe Village, East Lombok." data-full="./assets/images/LightTrap.jpeg">
-                <img src="./assets/images/internetWorkProgram.jpeg" alt="Seriwe Village Office Network Optimization" class="resume-thumb" data-caption="Upgrading PC wireless network connectivity at the Seriwe Village Office, East Lombok." data-full="./assets/images/internetWorkProgram.jpeg">
+                <img src="./assets/images/LightTrap.jpeg" alt="Solar-Powered Light Trap in Seriwe Village"
+                  class="resume-thumb"
+                  data-caption="Installation of a solar-powered light trap to support agricultural pest control in Seriwe Village, East Lombok."
+                  data-full="./assets/images/LightTrap.jpeg">
+                <img src="./assets/images/internetWorkProgram.jpeg" alt="Seriwe Village Office Network Optimization"
+                  class="resume-thumb"
+                  data-caption="Upgrading PC wireless network connectivity at the Seriwe Village Office, East Lombok."
+                  data-full="./assets/images/internetWorkProgram.jpeg">
               </div>
             </li>
 
@@ -653,7 +508,6 @@
 
         </section>
 
-        <!-- ORGANIZATIONS & COMMITTEE -->
         <section class="timeline">
 
           <div class="title-wrapper">
@@ -677,8 +531,10 @@
               </p>
 
               <div class="timeline-images">
-                <img src="./assets/images/passing.jpg" alt="PGN Solution site" class="resume-thumb" data-caption="Passing a basket ball demonstration" data-full="./assets/images/passing.jpg">
-                <img src="./assets/images/Heroes2025.jpg" alt="Team working" class="resume-thumb" data-caption="Heroes team 2025" data-full="./assets/images/Heroes2025.jpg">                  
+                <img src="./assets/images/passing.jpg" alt="PGN Solution site" class="resume-thumb"
+                  data-caption="Passing a basket ball demonstration" data-full="./assets/images/passing.jpg">
+                <img src="./assets/images/Heroes2025.jpg" alt="Team working" class="resume-thumb"
+                  data-caption="Heroes team 2025" data-full="./assets/images/Heroes2025.jpg">
               </div>
 
             </li>
@@ -690,17 +546,22 @@
               <span>July 2024 — November 2024</span>
 
               <p class="timeline-text">
-                Played an active role in mentoring and assisting over 350 new students at the Vocational School of Universitas Gadjah Mada during their campus orientation period, helping them adjust to university life and fostering a sense of community.
+                Played an active role in mentoring and assisting over 350 new students at the Vocational School of
+                Universitas Gadjah Mada during their campus orientation period, helping them adjust to university life
+                and fostering a sense of community.
               </p>
 
               <div class="timeline-images">
-                <img src="./assets/images/talent.jpg" alt="PGN Solution site" class="resume-thumb" data-caption="Selected as talent performer in Pionir Permadani 2024" data-full="./assets/images/talent.jpg">
+                <img src="./assets/images/talent.jpg" alt="PGN Solution site" class="resume-thumb"
+                  data-caption="Selected as talent performer in Pionir Permadani 2024"
+                  data-full="./assets/images/talent.jpg">
               </div>
 
             </li>
 
             <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Himpunan Mahasiswa Teknologi Rekayasa Instrumentasi dan Kontrol - Yogyakarta</h4>
+              <h4 class="h4 timeline-item-title">Himpunan Mahasiswa Teknologi Rekayasa Instrumentasi dan Kontrol -
+                Yogyakarta</h4>
               <span>December 2023 — February 2025</span>
               <p class="timeline-text">
                 Organized and facilitated study sessions for peers and junior students ahead of midterm
@@ -710,8 +571,10 @@
               </p>
 
               <div class="timeline-images">
-                <img src="./assets/images/tracer.jpg" alt="PGN Solution site" class="resume-thumb" data-caption="TRIK Research and Development Center 2025" data-full="./assets/images/tracer.jpg">
-                <img src="./assets/images/02.jpg" alt="Team working" class="resume-thumb" data-caption="TRIK Study Club 2024" data-full="./assets/images/02.jpg">                  
+                <img src="./assets/images/tracer.jpg" alt="PGN Solution site" class="resume-thumb"
+                  data-caption="TRIK Research and Development Center 2025" data-full="./assets/images/tracer.jpg">
+                <img src="./assets/images/02.jpg" alt="Team working" class="resume-thumb"
+                  data-caption="TRIK Study Club 2024" data-full="./assets/images/02.jpg">
               </div>
 
             </li>
@@ -720,28 +583,29 @@
 
         </section>
 
-        <!-- SOFT SKILLS & LANGUAGES -->
         <section class="timeline">
           <div class="title-wrapper">
             <div class="icon-box">
               <ion-icon name="chatbubbles-outline"></ion-icon>
             </div>
             <h3 class="h3">Soft Skills &amp; Languages</h3>
-          </div>                      
+          </div>
 
           <ul class="timeline-list">
             <li class="timeline-item">
               <h4 class="h4 timeline-item-title">Soft Skills</h4>
               <p class="timeline-text">
-                Collaboration &amp; Teamwork, Effective Communication, Leadership &amp; Project Management, Adaptability &amp; Problem Solving, Initiative &amp; Creativity, Attention to Detail &amp; Accuracy.
+                Collaboration &amp; Teamwork, Effective Communication, Leadership &amp; Project Management, Adaptability
+                &amp; Problem Solving, Initiative &amp; Creativity, Attention to Detail &amp; Accuracy.
               </p>
             </li>
-            
+
             <li class="timeline-item">
               <h4 class="h4 timeline-item-title">Languages</h4>
               <p class="timeline-text">Bahasa Indonesia (Native)</p>
               <p class="timeline-text">
-                <a href="https://certs.duolingo.com/q58gt35wx2na3izx" target="_blank" rel="noopener noreferrer" style="color: var(--orange-yellow-crayola); text-decoration: none;">
+                <a href="https://certs.duolingo.com/q58gt35wx2na3izx" target="_blank" rel="noopener noreferrer"
+                  style="color: var(--orange-yellow-crayola); text-decoration: none;">
                   English (Upper Intermediate – CEFR B2, Duolingo Test 115)
                 </a>
               </p>
@@ -749,13 +613,12 @@
           </ul>
         </section>
 
-        <!-- TECHNICAL SKILLS -->
         <section class="skill">
 
           <h3 class="h3 skills-title">Technical Skills</h3>
 
           <div class="skills-grid">
-            
+
             <div class="skill-card">
               <h4 class="h4">Hardware &amp; Industrial</h4>
               <ul class="skill-tags">
@@ -794,14 +657,6 @@
         </section>
 
       </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
 
       <article class="portfolio" data-page="portfolio">
 
@@ -859,106 +714,94 @@
 
           <ul class="project-list">
 
-            <!-- <li class="project-item active" data-filter-item data-category="projects">
-              <a href="https://github.com/Heroes-UGM/KRAI-2025" target="_blank">
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-                  <img src="./assets/images/line_mesh_robot.jpeg" alt="Line Mesh Robot with custom PCBs" loading="lazy">
-                </figure>
-                <h3 class="project-title">Designed and Developed Line Mesh Robot</h3>
-                <p class="project-category">
-                  Developed a line-following robot equipped with 3 custom PCBs featuring sensor arrays, motor drivers, and an interactive OLED interface. Implemented pathfinding algorithms to detect and map the fastest route through a black-and-white grid arena, enhancing autonomous navigation and decision-making.
-                </p>
-              </a>
-            </li> -->
-            
             <li class="project-item active" data-filter-item data-category="activities">
-              <a href="#"
-                onclick="openModal(event, this)"
+              <a href="#" onclick="openModal(event, this)"
                 data-title="Enhancing Agricultural Productivity Through Solar-Powered Light Trap Innovation"
                 data-image="./assets/images/LightTrap.jpeg"
                 data-description="Developed and installed a solar-powered light trap in Seriwe Village, East Lombok, as an environmentally friendly pest-control solution to support agricultural productivity."
                 data-details="
-                  <h4>Activity Overview</h4>
-                  <p style='text-align: justify;'>
-                    As part of <strong>Universitas Gadjah Mada's Student Community Service (KKN-UGM)</strong> program in <strong>2026</strong>, I contributed to an agricultural innovation project in <strong>Seriwe Village, East Lombok, West Nusa Tenggara</strong>.
-                  </p>
-                  <p style='text-align: justify;'>
-                    The project focused on developing a <strong>solar-powered light trap</strong> as an environmentally friendly approach to pest control in agricultural areas. The system uses light to attract insect pests, providing an alternative to conventional pest-control methods.
-                  </p>
-                  <p style='text-align: justify;'>
-                    The activity resulted in the construction and installation of <strong>one solar-powered light trap unit</strong>, providing a practical pest-management solution intended to support <strong>agricultural productivity</strong> in Seriwe Village.
-                  </p>
-                ">
+      <h4>Activity Overview</h4>
+      <p style='text-align: justify;'>
+        As part of <strong>Universitas Gadjah Mada's Student Community Service (KKN-UGM)</strong> program in <strong>2026</strong>, I contributed to an agricultural innovation project in <strong>Seriwe Village, East Lombok, West Nusa Tenggara</strong>.
+      </p>
+      <p style='text-align: justify;'>
+        The project focused on developing a <strong>solar-powered light trap</strong> as an environmentally friendly approach to pest control in agricultural areas. The system uses light to attract insect pests, providing an alternative to conventional pest-control methods.
+      </p>
+      <p style='text-align: justify;'>
+        The activity resulted in the construction and installation of <strong>one solar-powered light trap unit</strong>, providing a practical pest-management solution intended to support <strong>agricultural productivity</strong> in Seriwe Village.
+      </p>
+      ">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-                  <img src="./assets/images/LightTrap.jpeg" alt="Enhancing Agricultural Productivity Through Solar-Powered Light Trap Innovation" loading="lazy">
+                  <img src="./assets/images/LightTrap.jpeg"
+                    alt="Enhancing Agricultural Productivity Through Solar-Powered Light Trap Innovation"
+                    loading="lazy">
                 </figure>
-                <h3 class="project-title">Enhancing Agricultural Productivity Through Solar-Powered Light Trap Innovation</h3> 
-                <p class="project-category">Developed and installed a solar-powered light trap as an environmentally friendly pest-control solution to support agricultural productivity in Seriwe Village.</p>
+                <h3 class="project-title">Enhancing Agricultural Productivity Through Solar-Powered Light Trap
+                  Innovation</h3>
+                <p class="project-category">Developed and installed a solar-powered light trap as an environmentally
+                  friendly pest-control solution to support agricultural productivity in Seriwe Village.</p>
               </a>
             </li>
-            
+
             <li class="project-item active" data-filter-item data-category="activities">
-              <a href="#"
-                onclick="openModal(event, this)"
+              <a href="#" onclick="openModal(event, this)"
                 data-title="Optimizing Internet Network Infrastructure for PC Facilities at the Seriwe Village Office"
                 data-image="./assets/images/internetWorkProgram.jpeg"
                 data-description="Installed a Wi-Fi card on a computer at the Seriwe Village Office, East Lombok, West Nusa Tenggara, enabling the computer to connect to the office's wireless internet network and supporting administrative and public service activities."
                 data-details="
-                  <h4>Activity Overview</h4>
-                  <p style='text-align: justify;'>
-                    As part of <strong>Universitas Gadjah Mada's Student Community Service (KKN-UGM)</strong> program in <strong>2026</strong>, I worked on improving the computer network infrastructure at the <strong>Seriwe Village Office, East Lombok, West Nusa Tenggara</strong>.
-                  </p>
-                  <p style='text-align: justify;'>
-                    The activity focused on enabling an existing office computer to access the internet. I installed a <strong>Wi-Fi card</strong> on the computer and configured it to connect to the available wireless network.
-                  </p>
-                  <p style='text-align: justify;'>
-                    The installation enabled the computer to access the internet and provided an additional workstation for <strong>village administration and public service activities</strong>.
-                  </p>
-                ">
+    <h4>Activity Overview</h4>
+    <p style='text-align: justify;'>
+      As part of <strong>Universitas Gadjah Mada's Student Community Service (KKN-UGM)</strong> program in <strong>2026</strong>, I worked on improving the computer network infrastructure at the <strong>Seriwe Village Office, East Lombok, West Nusa Tenggara</strong>.
+    </p>
+    <p style='text-align: justify;'>
+      The activity focused on enabling an existing office computer to access the internet. I installed a <strong>Wi-Fi card</strong> on the computer and configured it to connect to the available wireless network.
+    </p>
+    <p style='text-align: justify;'>
+      The installation enabled the computer to access the internet and provided an additional workstation for <strong>village administration and public service activities</strong>.
+    </p>
+    ">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-                  <img src="./assets/images/internetWorkProgram.jpeg" alt="Optimizing Internet Network Infrastructure for PC Facilities at the Seriwe Village Office" loading="lazy">
+                  <img src="./assets/images/internetWorkProgram.jpeg"
+                    alt="Optimizing Internet Network Infrastructure for PC Facilities at the Seriwe Village Office"
+                    loading="lazy">
                 </figure>
                 <h3 class="project-title">Optimizing Internet Network Infrastructure at Seriwe Village Office</h3>
                 <p class="project-category">
-                    Installed a Wi-Fi card on a village office computer to enable internet connectivity for administrative and public service activities.
+                  Installed a Wi-Fi card on a village office computer to enable internet connectivity for administrative
+                  and public service activities.
                 </p>
               </a>
             </li>
 
             <li class="project-item active" data-filter-item data-category="activities">
-              <a href="#"
-                onclick="openModal(event, this)"
-                data-title="Kontes Robot ABU Indonesia 2025"
+              <a href="#" onclick="openModal(event, this)" data-title="Kontes Robot ABU Indonesia 2025"
                 data-image="./assets/images/robot2.gif"
                 data-description="Participated in the KRAI 2025 as a member of Team Heroes, developing two basketball-themed robots and achieving a top 8 national ranking among 40 participating universities."
                 data-details="
-                  <h4>Competition Overview</h4>
-                  <p style='text-align: justify;'>
-                      In 2025, the <strong>ABU Robocon</strong> international robotics competition was held in <strong>Mongolia</strong>, featuring a <strong>basketball-themed challenge</strong> where autonomous robots competed in passing, dribbling, and shooting basketballs.
-                  </p>
-                  <p style='text-align: justify;'>
-                    In Indonesia, this international event is represented through <strong>Kontes Robot ABU Indonesia (KRAI)</strong>, one of the main branches of <strong>Kontes Robot Indonesia (KRI)</strong> organized by the <strong>Ministry of Education, Culture, Research, and Technology</strong>.
-                  </p>
-                  <p style='text-align: justify;'>
-                    The competition consisted of several stages that every university must pass to earn the opportunity to represent Indonesia at the international level. The first stage was the <strong>online visitation</strong>, where the committee evaluated each team's robot performance in specific tasks such as <strong>passing</strong>, <strong>shooting</strong>, and <strong>dribbling</strong> a basketball.
-                  </p>
-                  <p style='text-align: justify;'>
-                    Teams that successfully passed the online stage advanced to the <strong>national stage</strong>, held at <strong>Institut Teknologi Bandung (ITB)</strong>. In this round, the best teams from across Indonesia competed directly against one another.
-                  </p>
-                  <p style='text-align: justify;'>
-                    As part of <strong>Team Heroes</strong>, my team and I developed two basketball-playing robots and successfully achieved a <strong>Top 8 national ranking</strong> among <strong>40 participating universities</strong>.
-                  </p>
+  <h4>Competition Overview</h4>
+  <p style='text-align: justify;'>
+    In 2025, the <strong>ABU Robocon</strong> international robotics competition was held in <strong>Mongolia</strong>, featuring a <strong>basketball-themed challenge</strong> where autonomous robots competed in passing, dribbling, and shooting basketballs.
+  </p>
+  <p style='text-align: justify;'>
+    In Indonesia, this international event is represented through <strong>Kontes Robot ABU Indonesia (KRAI)</strong>, one of the main branches of <strong>Kontes Robot Indonesia (KRI)</strong> organized by the <strong>Ministry of Education, Culture, Research, and Technology</strong>.
+  </p>
+  <p style='text-align: justify;'>
+    The competition consisted of several stages that every university must pass to earn the opportunity to represent Indonesia at the international level. The first stage was the <strong>online visitation</strong>, where the committee evaluated each team's robot performance in specific tasks such as <strong>passing</strong>, <strong>shooting</strong>, and <strong>dribbling</strong> a basketball.
+  </p>
+  <p style='text-align: justify;'>
+    Teams that successfully passed the online stage advanced to the <strong>national stage</strong>, held at <strong>Institut Teknologi Bandung (ITB)</strong>. In this round, the best teams from across Indonesia competed directly against one another.
+  </p>
+  <p style='text-align: justify;'>
+    As part of <strong>Team Heroes</strong>, my team and I developed two basketball-playing robots and successfully achieved a <strong>Top 8 national ranking</strong> among <strong>40 participating universities</strong>.
+  </p>
 
-                ">
+  ">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
@@ -967,70 +810,69 @@
                 </figure>
                 <h3 class="project-title">Kontes Robot ABU Indonesia 2025</h3>
                 <p class="project-category">
-                  Participated in the KRAI 2025 as a member of Team Heroes, developing two basketball-themed robots and achieving a top 8 national ranking among 40 participating universities.
+                  Participated in the KRAI 2025 as a member of Team Heroes, developing two basketball-themed robots and
+                  achieving a top 8 national ranking among 40 participating universities.
                 </p>
               </a>
             </li>
 
             <li class="project-item active" data-filter-item data-category="projects">
-              <a href="#"
-                onclick="openModal(event, this)"
-                data-title="Line Follower Robot with Pixy2 Cam"
+              <a href="#" onclick="openModal(event, this)" data-title="Line Follower Robot with Pixy2 Cam"
                 data-image="./assets/images/pixyLineDetection.gif"
                 data-description="A self-driving car prototype powered by an ESP32 microcontroller, featuring a Pixy2 vision sensor for high-speed line vector tracking, a custom integrated PCB, and an on-device OLED menu for real-time PID and servo tuning."
                 data-details="
-                  <h4>Project Overview</h4>
-                  <p style='text-align: justify;'>
-                    This project presents an autonomous <strong>line-follower robot</strong> powered by an <strong>ESP32 microcontroller</strong>, equipped with a <strong>Pixy2 camera</strong> for vision-based line detection and an <strong>OLED display</strong> for real-time telemetry and user interface feedback. 
-                    Through the integration of embedded control, computer vision, and custom PCB hardware, the prototype demonstrates how compact, low-cost hardware can achieve reliable semi-autonomous navigation and adaptive steering.
-                  </p>
+  <h4>Project Overview</h4>
+  <p style='text-align: justify;'>
+    This project presents an autonomous <strong>line-follower robot</strong> powered by an <strong>ESP32 microcontroller</strong>, equipped with a <strong>Pixy2 camera</strong> for vision-based line detection and an <strong>OLED display</strong> for real-time telemetry and user interface feedback.
+    Through the integration of embedded control, computer vision, and custom PCB hardware, the prototype demonstrates how compact, low-cost hardware can achieve reliable semi-autonomous navigation and adaptive steering.
+  </p>
 
-                  <h4>1. Hardware Architecture &amp; Custom PCB</h4>
-                  <p style='text-align: justify;'>
-                    To eliminate loose jumper wiring and improve signal reliability, the electronics were consolidated onto a <strong>custom-designed main PCB</strong> divided into five functional subsystems:
-                  </p>
-                  <ul class='modal-spec-list'>
-                    <li><strong>Control System (Kontrol Sistem):</strong> An <strong>ESP32</strong> serves as the central processing unit, handling Pixy2 SPI/I2C data acquisition, PID calculations, OLED menu rendering, and PWM actuator signals.</li>
-                    <li><strong>Sensory &amp; Visual Interface (Sistem Sensorik &amp; Visual):</strong> Combines the <strong>Pixy2 camera</strong> for track perception with an <strong>OLED screen</strong> and <strong>four tactile pushbuttons</strong> for standalone parameter configuration.</li>
-                    <li><strong>Power Management (Suplai Daya):</strong> Powered by an <strong>11.1V LiPo battery</strong> stepped down through a <strong>5V DC-DC buck converter</strong> to provide stable regulated power for the logic and servo rails.</li>
-                    <li><strong>Drive Speed Control (Kontrol Kecepatan):</strong> Dedicated motor driver circuitry independently regulates the left (<em>Motor kiri</em>) and right (<em>Motor kanan</em>) DC gearmotors for differential speed control.</li>
-                    <li><strong>Directional &amp; Gimbal Control (Kendali Arah):</strong> Three PWM servo channels (<em>Servo A, B, and C</em>) manage directional steering and multi-axis camera orientation.</li>
-                  </ul>
+  <h4>1. Hardware Architecture &amp; Custom PCB</h4>
+  <p style='text-align: justify;'>
+    To eliminate loose jumper wiring and improve signal reliability, the electronics were consolidated onto a <strong>custom-designed main PCB</strong> divided into five functional subsystems:
+  </p>
+  <ul class='modal-spec-list'>
+    <li><strong>Control System (Kontrol Sistem):</strong> An <strong>ESP32</strong> serves as the central processing unit, handling Pixy2 SPI/I2C data acquisition, PID calculations, OLED menu rendering, and PWM actuator signals.</li>
+    <li><strong>Sensory &amp; Visual Interface (Sistem Sensorik &amp; Visual):</strong> Combines the <strong>Pixy2 camera</strong> for track perception with an <strong>OLED screen</strong> and <strong>four tactile pushbuttons</strong> for standalone parameter configuration.</li>
+    <li><strong>Power Management (Suplai Daya):</strong> Powered by an <strong>11.1V LiPo battery</strong> stepped down through a <strong>5V DC-DC buck converter</strong> to provide stable regulated power for the logic and servo rails.</li>
+    <li><strong>Drive Speed Control (Kontrol Kecepatan):</strong> Dedicated motor driver circuitry independently regulates the left (<em>Motor kiri</em>) and right (<em>Motor kanan</em>) DC gearmotors for differential speed control.</li>
+    <li><strong>Directional &amp; Gimbal Control (Kendali Arah):</strong> Three PWM servo channels (<em>Servo A, B, and C</em>) manage directional steering and multi-axis camera orientation.</li>
+  </ul>
 
-                  <figure class='modal-figure'>
-                    <img src='./assets/images/Diagram-blok-Self-driving-car-robot.jpg' alt='Hardware Block Diagram and Custom PCB Layout' class='modal-detail-img'>
-                    <figcaption class='modal-caption'>System block diagram mapping the custom PCB subsystems, power regulation, sensors, and actuators.</figcaption>
-                  </figure>
+  <figure class='modal-figure'>
+    <img src='./assets/images/Diagram-blok-Self-driving-car-robot.jpg' alt='Hardware Block Diagram and Custom PCB Layout' class='modal-detail-img'>
+    <figcaption class='modal-caption'>System block diagram mapping the custom PCB subsystems, power regulation, sensors, and actuators.</figcaption>
+  </figure>
 
-                  <h4>2. Mechanical Chassis Design</h4>
-                  <p style='text-align: justify;'>
-                    The robot is built on a compact 4-wheel differential-drive chassis measuring <strong>33 cm &times; 21 cm</strong>. The custom green PCB is mounted centrally on the upper deck for balanced weight distribution and easy access to the OLED screen and tuning buttons, while a dedicated front bracket positions the Pixy2 camera at an optimal downward angle to maximize track look-ahead distance.
-                  </p>
+  <h4>2. Mechanical Chassis Design</h4>
+  <p style='text-align: justify;'>
+    The robot is built on a compact 4-wheel differential-drive chassis measuring <strong>33 cm &times; 21 cm</strong>. The custom green PCB is mounted centrally on the upper deck for balanced weight distribution and easy access to the OLED screen and tuning buttons, while a dedicated front bracket positions the Pixy2 camera at an optimal downward angle to maximize track look-ahead distance.
+  </p>
 
-                  <figure class='modal-figure'>
-                    <img src='./assets/images/Mekanik-Self-driving-car-robot.jpg' alt='3D CAD Mechanical Views of the Robot Chassis' class='modal-detail-img'>
-                    <figcaption class='modal-caption'>3D CAD mechanical layout showing bottom (Tampak Bawah), top (Tampak Atas, 33 cm &times; 21 cm), and isometric side (Tampak Samping) views.</figcaption>
-                  </figure>
+  <figure class='modal-figure'>
+    <img src='./assets/images/Mekanik-Self-driving-car-robot.jpg' alt='3D CAD Mechanical Views of the Robot Chassis' class='modal-detail-img'>
+    <figcaption class='modal-caption'>3D CAD mechanical layout showing bottom (Tampak Bawah), top (Tampak Atas, 33 cm &times; 21 cm), and isometric side (Tampak Samping) views.</figcaption>
+  </figure>
 
-                  <h4>3. Vision Tracking &amp; On-Device PID Tuning</h4>
-                  <p style='text-align: justify;'>
-                    Using the Pixy2 camera's built-in <code>line_tracking</code> firmware running at <strong>~61.6 FPS</strong>, the vision processor isolates the dark track against the background and computes a real-time <strong>heading vector</strong> (red arrow) representing lateral offset and angular trajectory.
-                  </p>
-                  <p style='text-align: justify;'>
-                    The ESP32 feeds this vector error into a closed-loop <strong>PID controller</strong> to continuously adjust motor speeds and steering response. Using the <strong>four physical buttons</strong> and OLED menu, <strong>Proportional (P)</strong>, <strong>Integral (I)</strong>, and <strong>Derivative (D)</strong> constants—as well as servo angles—can be tuned directly on the robot without reflashing code.
-                  </p>
+  <h4>3. Vision Tracking &amp; On-Device PID Tuning</h4>
+  <p style='text-align: justify;'>
+    Using the Pixy2 camera's built-in <code>line_tracking</code> firmware running at <strong>~61.6 FPS</strong>, the vision processor isolates the dark track against the background and computes a real-time <strong>heading vector</strong> (red arrow) representing lateral offset and angular trajectory.
+  </p>
+  <p style='text-align: justify;'>
+    The ESP32 feeds this vector error into a closed-loop <strong>PID controller</strong> to continuously adjust motor speeds and steering response. Using the <strong>four physical buttons</strong> and OLED menu, <strong>Proportional (P)</strong>, <strong>Integral (I)</strong>, and <strong>Derivative (D)</strong> constants—as well as servo angles—can be tuned directly on the robot without reflashing code.
+  </p>
 
-                  <figure class='modal-figure'>
-                    <img src='./assets/images/Sistem-Pixy.jpg' alt='PixyMon Line Vector Detection Interface' class='modal-detail-img'>
-                    <figcaption class='modal-caption'>PixyMon real-time line tracking at ~61.6 FPS: raw camera feed with detected vector (left) and extracted vector output (right).</figcaption>
-                  </figure>
+  <figure class='modal-figure'>
+    <img src='./assets/images/Sistem-Pixy.jpg' alt='PixyMon Line Vector Detection Interface' class='modal-detail-img'>
+    <figcaption class='modal-caption'>PixyMon real-time line tracking at ~61.6 FPS: raw camera feed with detected vector (left) and extracted vector output (right).</figcaption>
+  </figure>
 
-                  <p style='margin-top: 1.25rem; text-align: justify;'>
-                    <a href='https://github.com/thoriqpb/Self-Driving-Car-with-Pixy2' target='_blank' rel='noopener noreferrer' style='color:#5bc0de; text-decoration:underline;'>
-                      View Source Code &amp; Documentation on GitHub &rarr;
-                    </a>
-                  </p>
-                ">
+  <p style='margin-top: 1.25rem; text-align: justify;'>
+    <a href='https://github.com/thoriqpb/Self-Driving-Car-with-Pixy2' target='_blank' rel='noopener noreferrer' style='color:#5bc0de; text-decoration:underline;'>
+    View Source Code &amp; Documentation on GitHub &rarr;
+  </a>
+</p>
+">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
@@ -1039,114 +881,112 @@
                 </figure>
                 <h3 class="project-title">Line Follower Robot with Pixy2 Cam</h3>
                 <p class="project-category">
-                  A self-driving car using an ESP32 microcontroller, a Pixy2 camera for line tracking, and a PID controller for steering and motor control.
+                  A self-driving car using an ESP32 microcontroller, a Pixy2 camera for line tracking, and a PID
+                  controller for steering and motor control.
                 </p>
               </a>
             </li>
 
-            
             <li class="project-item active" data-filter-item data-category="projects">
-              <a href="#"
-                onclick="openModal(event, this)"
-                data-title="Line Maze Robot"
+              <a href="#" onclick="openModal(event, this)" data-title="Line Maze Robot"
                 data-image="./assets/images/demoLineMaze.gif"
                 data-description="An intelligent line-following and maze-solving robot built around three modular custom PCBs, an 8-channel multiplexed photodiode array, opto-isolated MOSFET H-bridge drivers, and closed-loop PID control."
                 data-details="
-                  <h4>Project Overview</h4>
-                  <p style='text-align: justify;'>
-                    The <strong>Line Maze Robot</strong> is an autonomous mobile robot engineered to navigate, map, and compute the <strong>fastest path</strong> through a black-and-white grid maze. 
-                    Built on a custom <strong>three-board modular PCB architecture</strong>, the system integrates multiplexed optical sensing, opto-isolated high-current motor control, closed-loop <strong>PID steering</strong>, and an on-board <strong>OLED interface</strong> for real-time tuning and pathfinding execution.
-                  </p>
-                  <ul class='modal-spec-list'>
-                    <li><strong>Intersection &amp; Path Detection:</strong> Uses an 8-channel optical sensor array to distinguish straight tracks, turns, T-junctions, and dead ends.</li>
-                    <li><strong>Path Memory &amp; Optimization:</strong> Records turns during the exploration run and simplifies the route in memory to eliminate dead-end branches.</li>
-                    <li><strong>High-Speed Shortest-Path Execution:</strong> Executes the optimized route on subsequent runs using tuned PID velocity control.</li>
-                  </ul>
+  <h4>Project Overview</h4>
+  <p style='text-align: justify;'>
+    The <strong>Line Maze Robot</strong> is an autonomous mobile robot engineered to navigate, map, and compute the <strong>fastest path</strong> through a black-and-white grid maze.
+    Built on a custom <strong>three-board modular PCB architecture</strong>, the system integrates multiplexed optical sensing, opto-isolated high-current motor control, closed-loop <strong>PID steering</strong>, and an on-board <strong>OLED interface</strong> for real-time tuning and pathfinding execution.
+  </p>
+  <ul class='modal-spec-list'>
+    <li><strong>Intersection &amp; Path Detection:</strong> Uses an 8-channel optical sensor array to distinguish straight tracks, turns, T-junctions, and dead ends.</li>
+    <li><strong>Path Memory &amp; Optimization:</strong> Records turns during the exploration run and simplifies the route in memory to eliminate dead-end branches.</li>
+    <li><strong>High-Speed Shortest-Path Execution:</strong> Executes the optimized route on subsequent runs using tuned PID velocity control.</li>
+  </ul>
 
-                  <h4>1. System Architecture</h4>
-                  <p style='text-align: justify;'>
-                    The robot operates as a closed-loop embedded control system divided into five interconnected subsystems: the <strong>Sensor Subsystem</strong> (8-channel photodiode array + <code>74HC4051</code> multiplexer) observes the line maze environment; the <strong>User Interface Subsystem</strong> (OLED display + tactile buttons) feeds configuration commands into the <strong>Control Subsystem</strong> (<code>Arduino Nano</code>); and the <strong>Actuator Subsystem</strong> (H-bridge driver + dual DC gearmotors) drives the <strong>Mechanical Subsystem</strong> to continuously close the position feedback loop.
-                  </p>
+  <h4>1. System Architecture</h4>
+  <p style='text-align: justify;'>
+    The robot operates as a closed-loop embedded control system divided into five interconnected subsystems: the <strong>Sensor Subsystem</strong> (8-channel photodiode array + <code>74HC4051</code> multiplexer) observes the line maze environment; the <strong>User Interface Subsystem</strong> (OLED display + tactile buttons) feeds configuration commands into the <strong>Control Subsystem</strong> (<code>Arduino Nano</code>); and the <strong>Actuator Subsystem</strong> (H-bridge driver + dual DC gearmotors) drives the <strong>Mechanical Subsystem</strong> to continuously close the position feedback loop.
+  </p>
 
-                  <figure class='modal-figure'>
-                    <img src='./assets/images/LF_implementasi.png' alt='System Architecture Block Diagram' class='modal-detail-img'>
-                    <figcaption class='modal-caption'>Closed-loop system block diagram illustrating interactions across the sensor, UI, control, actuator, and mechanical subsystems.</figcaption>
-                  </figure>
+  <figure class='modal-figure'>
+    <img src='./assets/images/LF_implementasi.png' alt='System Architecture Block Diagram' class='modal-detail-img'>
+    <figcaption class='modal-caption'>Closed-loop system block diagram illustrating interactions across the sensor, UI, control, actuator, and mechanical subsystems.</figcaption>
+  </figure>
 
-                  <h4>2. Mechanical Chassis Design</h4>
-                  <p style='text-align: justify;'>
-                    The mechanical platform is built from a lightweight, rigid <strong>acrylic chassis measuring 18 &times; 13 &times; 6 cm</strong>, engineered for low rotational inertia and balanced component placement:
-                  </p>
-                  <ul class='modal-spec-list'>
-                    <li><strong>Sensor Wing Placement:</strong> The 8-photodiode array is mounted underneath the front overhang, matched to the <strong>2 cm line width</strong> for crisp edge and intersection detection.</li>
-                    <li><strong>Front Balancer:</strong> A <strong>1 cm diameter ball caster</strong> supports the front assembly while minimizing sliding friction during sharp 90&deg; and 180&deg; turns.</li>
-                    <li><strong>Differential Drive System:</strong> Two <strong>5 cm diameter wheels</strong> driven by geared DC motors provide high traction on straightaways and rapid differential pivoting.</li>
-                  </ul>
+  <h4>2. Mechanical Chassis Design</h4>
+  <p style='text-align: justify;'>
+    The mechanical platform is built from a lightweight, rigid <strong>acrylic chassis measuring 18 &times; 13 &times; 6 cm</strong>, engineered for low rotational inertia and balanced component placement:
+  </p>
+  <ul class='modal-spec-list'>
+    <li><strong>Sensor Wing Placement:</strong> The 8-photodiode array is mounted underneath the front overhang, matched to the <strong>2 cm line width</strong> for crisp edge and intersection detection.</li>
+    <li><strong>Front Balancer:</strong> A <strong>1 cm diameter ball caster</strong> supports the front assembly while minimizing sliding friction during sharp 90&deg; and 180&deg; turns.</li>
+    <li><strong>Differential Drive System:</strong> Two <strong>5 cm diameter wheels</strong> driven by geared DC motors provide high traction on straightaways and rapid differential pivoting.</li>
+  </ul>
 
-                  <figure class='modal-figure'>
-                    <img src='./assets/images/LF_desainMekanis.png' alt='Mechanical Chassis CAD Layout' class='modal-detail-img'>
-                    <figcaption class='modal-caption'>Top and bottom CAD views highlighting the 18 &times; 13 &times; 6 cm acrylic chassis, front sensor placement, 1 cm ball caster, and 5 cm geared drive wheels.</figcaption>
-                  </figure>
+  <figure class='modal-figure'>
+    <img src='./assets/images/LF_desainMekanis.png' alt='Mechanical Chassis CAD Layout' class='modal-detail-img'>
+    <figcaption class='modal-caption'>Top and bottom CAD views highlighting the 18 &times; 13 &times; 6 cm acrylic chassis, front sensor placement, 1 cm ball caster, and 5 cm geared drive wheels.</figcaption>
+  </figure>
 
-                  <h4>3. Modular Custom PCB Design</h4>
-                  <p style='text-align: justify;'>
-                    Rather than relying on a single monolithic board or breadboard wiring, the electronics are split into <strong>three dedicated custom PCBs</strong>—<strong>PCB Sensor</strong>, <strong>PCB H-Bridge</strong>, and <strong>PCB Arduino</strong>—isolating noisy high-current motor switching from sensitive analog sensor readings and microcontroller logic.
-                  </p>
+  <h4>3. Modular Custom PCB Design</h4>
+  <p style='text-align: justify;'>
+    Rather than relying on a single monolithic board or breadboard wiring, the electronics are split into <strong>three dedicated custom PCBs</strong>—<strong>PCB Sensor</strong>, <strong>PCB H-Bridge</strong>, and <strong>PCB Arduino</strong>—isolating noisy high-current motor switching from sensitive analog sensor readings and microcontroller logic.
+  </p>
 
-                  <figure class='modal-figure'>
-                    <img src='./assets/images/LF_desainElektronis1.png' alt='3D CAD Overview of Three Custom PCBs' class='modal-detail-img'>
-                    <figcaption class='modal-caption'>3D CAD models of the three custom PCBs: Sensor Array PCB (left), Opto-Isolated H-Bridge &amp; Power PCB (center), and Microcontroller &amp; UI PCB (right).</figcaption>
-                  </figure>
+  <figure class='modal-figure'>
+    <img src='./assets/images/LF_desainElektronis1.png' alt='3D CAD Overview of Three Custom PCBs' class='modal-detail-img'>
+    <figcaption class='modal-caption'>3D CAD models of the three custom PCBs: Sensor Array PCB (left), Opto-Isolated H-Bridge &amp; Power PCB (center), and Microcontroller &amp; UI PCB (right).</figcaption>
+  </figure>
 
-                  <p style='text-align: justify;'>
-                    <strong>A. Sensor Array PCB:</strong> Features <strong>8 IR LED emitters</strong> paired with <strong>8 photodiode receivers</strong> routed through a <code>74HC4051</code> analog multiplexer to conserve microcontroller ADC pins. Using Ohm's Law (<em>V = IR</em>), <strong>330 &Omega;</strong> current-limiting resistors set LED forward current to ~6 mA (<em>V<sub>R</sub> = 2V, V<sub>f</sub> = 3V</em> from a 5V rail) for consistent illumination, while <strong>10 k&Omega;</strong> load resistors convert ~50 &mu;A photocurrent into a clean ~0.5V analog swing.
-                  </p>
+  <p style='text-align: justify;'>
+    <strong>A. Sensor Array PCB:</strong> Features <strong>8 IR LED emitters</strong> paired with <strong>8 photodiode receivers</strong> routed through a <code>74HC4051</code> analog multiplexer to conserve microcontroller ADC pins. Using Ohm's Law (<em>V = IR</em>), <strong>330 &Omega;</strong> current-limiting resistors set LED forward current to ~6 mA (<em>V<sub>R</sub> = 2V, V<sub>f</sub> = 3V</em> from a 5V rail) for consistent illumination, while <strong>10 k&Omega;</strong> load resistors convert ~50 &mu;A photocurrent into a clean ~0.5V analog swing.
+  </p>
 
-                  <figure class='modal-figure'>
-                    <img src='./assets/images/LF_desainElektronis2.png' alt='Sensor PCB Layout and Fabricated Board' class='modal-detail-img'>
-                    <figcaption class='modal-caption'>8-channel optical sensor PCB design, trace routing, physical assembly, and component sizing with the 74HC4051 multiplexer.</figcaption>
-                  </figure>
+  <figure class='modal-figure'>
+    <img src='./assets/images/LF_desainElektronis2.png' alt='Sensor PCB Layout and Fabricated Board' class='modal-detail-img'>
+    <figcaption class='modal-caption'>8-channel optical sensor PCB design, trace routing, physical assembly, and component sizing with the 74HC4051 multiplexer.</figcaption>
+  </figure>
 
-                  <p style='text-align: justify;'>
-                    <strong>B. Opto-Isolated H-Bridge &amp; Power PCB:</strong> Built with complementary <code>IRLB3034</code> N-channel MOSFETs (ultra-low <em>R<sub>DS(on)</sub></em> &approx; 0.0035 &Omega;, 195A rating) and <code>IRF9540</code> P-channel MOSFETs (23A, -100V breakdown) for bidirectional motor control. <code>PC817</code> optocouplers galvanically isolate Arduino PWM signals from motor voltage transients, flyback diodes (<em>D3&ndash;D8</em>) suppress inductive spikes, and an onboard <code>LM2596S</code> buck converter with a 470 &mu;H inductor steps down 12V battery power to a regulated 5V logic rail.
-                  </p>
+  <p style='text-align: justify;'>
+    <strong>B. Opto-Isolated H-Bridge &amp; Power PCB:</strong> Built with complementary <code>IRLB3034</code> N-channel MOSFETs (ultra-low <em>R<sub>DS(on)</sub></em> &approx; 0.0035 &Omega;, 195A rating) and <code>IRF9540</code> P-channel MOSFETs (23A, -100V breakdown) for bidirectional motor control. <code>PC817</code> optocouplers galvanically isolate Arduino PWM signals from motor voltage transients, flyback diodes (<em>D3&ndash;D8</em>) suppress inductive spikes, and an onboard <code>LM2596S</code> buck converter with a 470 &mu;H inductor steps down 12V battery power to a regulated 5V logic rail.
+  </p>
 
-                  <figure class='modal-figure'>
-                    <img src='./assets/images/LF_desainElektronis3.png' alt='H-Bridge Motor Driver PCB and Components' class='modal-detail-img'>
-                    <figcaption class='modal-caption'>Custom H-Bridge and LM2596S power regulation PCB featuring IRLB3034/IRF9540 MOSFETs and PC817 optocoupler isolation.</figcaption>
-                  </figure>
+  <figure class='modal-figure'>
+    <img src='./assets/images/LF_desainElektronis3.png' alt='H-Bridge Motor Driver PCB and Components' class='modal-detail-img'>
+    <figcaption class='modal-caption'>Custom H-Bridge and LM2596S power regulation PCB featuring IRLB3034/IRF9540 MOSFETs and PC817 optocoupler isolation.</figcaption>
+  </figure>
 
-                  <p style='text-align: justify;'>
-                    <strong>C. Microcontroller &amp; User Interface PCB:</strong> Houses the <code>Arduino Nano</code>, a <code>GME12864-49</code> <strong>OLED display</strong>, <strong>four mini pushbuttons</strong>, and an audio <strong>buzzer</strong>, allowing direct menu navigation, sensor calibration, and PID parameter adjustments on the track without re-uploading firmware.
-                  </p>
+  <p style='text-align: justify;'>
+    <strong>C. Microcontroller &amp; User Interface PCB:</strong> Houses the <code>Arduino Nano</code>, a <code>GME12864-49</code> <strong>OLED display</strong>, <strong>four mini pushbuttons</strong>, and an audio <strong>buzzer</strong>, allowing direct menu navigation, sensor calibration, and PID parameter adjustments on the track without re-uploading firmware.
+  </p>
 
-                  <figure class='modal-figure'>
-                    <img src='./assets/images/LF_desainElektronis4.png' alt='Microcontroller and OLED UI PCB' class='modal-detail-img'>
-                    <figcaption class='modal-caption'>Microcontroller PCB layout and assembled board integrating the Arduino Nano, GME12864-49 OLED screen, four tactile buttons, and buzzer.</figcaption>
-                  </figure>
+  <figure class='modal-figure'>
+    <img src='./assets/images/LF_desainElektronis4.png' alt='Microcontroller and OLED UI PCB' class='modal-detail-img'>
+    <figcaption class='modal-caption'>Microcontroller PCB layout and assembled board integrating the Arduino Nano, GME12864-49 OLED screen, four tactile buttons, and buzzer.</figcaption>
+  </figure>
 
-                  <h4>4. Closed-Loop PID Control &amp; Motor Mixing</h4>
-                  <p style='text-align: justify;'>
-                    Lateral track error <em>e(t)</em> is computed as the normalized weighted sum across the 8 optical sensors and processed through a continuous-time <strong>PID control law</strong>:
-                  </p>
-                  <p style='text-align: center; font-family: monospace; background: var(--onyx); padding: 8px; border-radius: 6px;'>
-                    u(t) = K<sub>p</sub>&middot;e(t) + K<sub>i</sub>&middot;&int;e(&tau;)d&tau; + K<sub>d</sub>&middot;(de(t)/dt)
-                  </p>
-                  <p style='text-align: justify;'>
-                    The resulting control adjustment is applied differentially to the left and right PWM motor channels with clamping and hardware trim compensation (<code>LeftSpeed = constrain(SPEED_BASE + Adjustment, 0, 255)</code> and <code>RightSpeed = constrain(SPEED_BASE - Adjustment + 15, 0, 255)</code>) to ensure straight tracking and smooth high-speed cornering.
-                  </p>
+  <h4>4. Closed-Loop PID Control &amp; Motor Mixing</h4>
+  <p style='text-align: justify;'>
+    Lateral track error <em>e(t)</em> is computed as the normalized weighted sum across the 8 optical sensors and processed through a continuous-time <strong>PID control law</strong>:
+  </p>
+  <p style='text-align: center; font-family: monospace; background: var(--onyx); padding: 8px; border-radius: 6px;'>
+    u(t) = K<sub>p</sub>&middot;e(t) + K<sub>i</sub>&middot;&int;e(&tau;)d&tau; + K<sub>d</sub>&middot;(de(t)/dt)
+  </p>
+  <p style='text-align: justify;'>
+    The resulting control adjustment is applied differentially to the left and right PWM motor channels with clamping and hardware trim compensation (<code>LeftSpeed = constrain(SPEED_BASE + Adjustment, 0, 255)</code> and <code>RightSpeed = constrain(SPEED_BASE - Adjustment + 15, 0, 255)</code>) to ensure straight tracking and smooth high-speed cornering.
+  </p>
 
-                  <figure class='modal-figure'>
-                    <img src='./assets/images/LF_kontrol.png' alt='PID Control Loop and Motor PWM Mixing Diagram' class='modal-detail-img'>
-                    <figcaption class='modal-caption'>Closed-loop PID control block diagram showing weighted-sum error calculation, P/I/D terms, and constrained PWM motor mixing.</figcaption>
-                  </figure>
+  <figure class='modal-figure'>
+    <img src='./assets/images/LF_kontrol.png' alt='PID Control Loop and Motor PWM Mixing Diagram' class='modal-detail-img'>
+    <figcaption class='modal-caption'>Closed-loop PID control block diagram showing weighted-sum error calculation, P/I/D terms, and constrained PWM motor mixing.</figcaption>
+  </figure>
 
-                  <p style='margin-top: 1.25rem; text-align: justify;'>
-                    <a href='https://github.com/thoriqpb/Line-Mesh-Project' target='_blank' rel='noopener noreferrer' style='color:#5bc0de; text-decoration:underline;'>
-                      View Source Code &amp; PCB Files on GitHub &rarr;
-                    </a>
-                  </p>
-                ">
+  <p style='margin-top: 1.25rem; text-align: justify;'>
+    <a href='https://github.com/thoriqpb/Line-Mesh-Project' target='_blank' rel='noopener noreferrer' style='color:#5bc0de; text-decoration:underline;'>
+    View Source Code &amp; PCB Files on GitHub &rarr;
+  </a>
+</p>
+">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
@@ -1155,79 +995,79 @@
                 </figure>
                 <h3 class="project-title">Line Maze Robot</h3>
                 <p class="project-category">
-                  Intelligent line-following robot built with custom PCBs and pathfinding algorithms for optimal maze-solving performance.
+                  Intelligent line-following robot built with custom PCBs and pathfinding algorithms for optimal
+                  maze-solving performance.
                 </p>
               </a>
             </li>
 
             <li class="project-item active" data-filter-item data-category="projects">
-              <a href="#"
-                onclick="openModal(event, this)"
+              <a href="#" onclick="openModal(event, this)"
                 data-title="Heart Failure Survival Prediction using Machine Learning"
                 data-image="./assets/images/demo.gif"
                 data-description="A comparative study of Decision Tree, Random Forest, and Neural Network models for predicting heart failure survival outcomes."
                 data-details="
-                  <h4>Project Overview</h4>
-                  <p style='text-align: justify;'>
-                    This project presents a <strong>comparative analysis</strong> of three <strong>machine learning models</strong>—Decision Tree, Random Forest, and Neural Network—for predicting <strong>patient survival outcomes</strong> in cases of <strong>heart failure</strong>. 
-                    The study was inspired by the <strong>global burden of heart disease</strong> and the need for <strong>accurate, accessible, and data-efficient</strong> clinical prediction tools.
-                  </p>
+  <h4>Project Overview</h4>
+  <p style='text-align: justify;'>
+    This project presents a <strong>comparative analysis</strong> of three <strong>machine learning models</strong>—Decision Tree, Random Forest, and Neural Network—for predicting <strong>patient survival outcomes</strong> in cases of <strong>heart failure</strong>.
+    The study was inspired by the <strong>global burden of heart disease</strong> and the need for <strong>accurate, accessible, and data-efficient</strong> clinical prediction tools.
+  </p>
 
-                  <p style='text-align: justify;'>
-                    By leveraging only <strong>four routinely collected clinical features</strong>, this research highlights how predictive models can remain effective even in <strong>data-limited medical settings</strong>. 
-                    Each model was trained and evaluated using <strong>accuracy</strong>, <strong>precision</strong>, and <strong>AUC metrics</strong> to ensure reliable performance and interpretability.
-                  </p>
+  <p style='text-align: justify;'>
+    By leveraging only <strong>four routinely collected clinical features</strong>, this research highlights how predictive models can remain effective even in <strong>data-limited medical settings</strong>.
+    Each model was trained and evaluated using <strong>accuracy</strong>, <strong>precision</strong>, and <strong>AUC metrics</strong> to ensure reliable performance and interpretability.
+  </p>
 
-                  <p style='text-align: justify;'>
-                    The results show that the <strong>neural network</strong> achieved the best balance between sensitivity and specificity, demonstrating the potential of <strong>deep learning</strong> in enhancing <strong>early diagnosis</strong> and <strong>clinical decision support</strong>. 
-                    This approach provides a promising foundation for implementing <strong>AI-assisted healthcare</strong> systems in real-world environments.
-                  </p>
+  <p style='text-align: justify;'>
+    The results show that the <strong>neural network</strong> achieved the best balance between sensitivity and specificity, demonstrating the potential of <strong>deep learning</strong> in enhancing <strong>early diagnosis</strong> and <strong>clinical decision support</strong>.
+    This approach provides a promising foundation for implementing <strong>AI-assisted healthcare</strong> systems in real-world environments.
+  </p>
 
-                  <p style='margin-top: 1rem; text-align: justify;'>
-                    For full documentation and code, visit 
-                    <a href='https://github.com/thoriqpb/Heart-Failure-Prediction' target='_blank' style='color:#5bc0de; text-decoration:underline;'>GitHub Repository</a>.
-                  </p>
-                ">
+  <p style='margin-top: 1rem; text-align: justify;'>
+    For full documentation and code, visit
+    <a href='https://github.com/thoriqpb/Heart-Failure-Prediction' target='_blank' style='color:#5bc0de; text-decoration:underline;'>GitHub Repository</a>.
+  </p>
+  ">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-                  <img src="./assets/images/nn.png" alt="Heart Failure Survival Prediction using Machine Learning" loading="lazy">
+                  <img src="./assets/images/nn.png" alt="Heart Failure Survival Prediction using Machine Learning"
+                    loading="lazy">
                 </figure>
                 <h3 class="project-title">Heart Failure Survival Prediction using Machine Learning</h3>
                 <p class="project-category">
-                  Comparative analysis of Decision Tree, Random Forest, and Neural Network models for predicting heart failure survival outcomes.
+                  Comparative analysis of Decision Tree, Random Forest, and Neural Network models for predicting heart
+                  failure survival outcomes.
                 </p>
               </a>
             </li>
 
             <li class="project-item active" data-filter-item data-category="projects">
-              <a href="#"
-                onclick="openModal(event, this)"
-                data-title="Fuzzy Logic Distance-Controlled Robot"
+              <a href="#" onclick="openModal(event, this)" data-title="Fuzzy Logic Distance-Controlled Robot"
                 data-image="./assets/images/fuzzy.jpeg"
                 data-description="A mini car project that uses fuzzy logic to maintain a stable distance from obstacles using an ultrasonic sensor and Sugeno inference."
                 data-details="
-                  <h4>Project Overview</h4>
-                  <p style='text-align: justify;'>
-                    This project demonstrates a <strong>mini autonomous car</strong> designed to maintain a constant <strong>15 cm distance</strong> from obstacles using <strong>fuzzy logic control</strong>. 
-                    It employs an <strong>HC-SR04 ultrasonic sensor</strong> to continuously measure distance and adjust motor speed accordingly.
-                  </p>
+  <h4>Project Overview</h4>
+  <p style='text-align: justify;'>
+    This project demonstrates a <strong>mini autonomous car</strong> designed to maintain a constant <strong>15 cm distance</strong> from obstacles using <strong>fuzzy logic control</strong>.
+    It employs an <strong>HC-SR04 ultrasonic sensor</strong> to continuously measure distance and adjust motor speed accordingly.
+  </p>
 
-                  <p style='text-align: justify;'>
-                    The <strong>Sugeno inference method</strong> was implemented to process sensor input data and determine motor responses in real time. 
-                    This approach enables the robot to respond smoothly to dynamic environmental changes without abrupt movements or collisions.
-                  </p>
+  <p style='text-align: justify;'>
+    The <strong>Sugeno inference method</strong> was implemented to process sensor input data and determine motor responses in real time.
+    This approach enables the robot to respond smoothly to dynamic environmental changes without abrupt movements or collisions.
+  </p>
 
-                  <p style='text-align: justify;'>
-                    Through careful tuning of membership functions and rule bases, the system achieved <strong>stable and precise control</strong> at short distances, demonstrating the practical application of fuzzy systems in <strong>non-linear control problems</strong>.
-                  </p>
+  <p style='text-align: justify;'>
+    Through careful tuning of membership functions and rule bases, the system achieved <strong>stable and precise control</strong> at short distances, demonstrating the practical application of fuzzy systems in <strong>non-linear control problems</strong>.
+  </p>
 
-                  <p style='margin-top: 1rem; text-align: justify;'>
-                    View the full source code and implementation details on 
-                    <a href='https://github.com/thoriqpb/Fuzzy-Logic-Distance-Controlled-Robot' target='_blank' style='color:#5bc0de; text-decoration:underline;'>GitHub Repository</a>.
-                  </p>
-                ">
+  <p style='margin-top: 1rem; text-align: justify;'>
+    View the full source code and implementation details on
+    <a href='https://github.com/thoriqpb/Fuzzy-Logic-Distance-Controlled-Robot' target='_blank' style='color:#5bc0de; text-decoration:underline;'>GitHub Repository</a>.
+  </p>
+  ">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
@@ -1236,119 +1076,116 @@
                 </figure>
                 <h3 class="project-title">Fuzzy Logic Distance-Controlled Robot</h3>
                 <p class="project-category">
-                  Mini car using fuzzy logic and Sugeno inference to maintain a stable 15 cm distance from obstacles via HC-SR04 ultrasonic sensor.
+                  Mini car using fuzzy logic and Sugeno inference to maintain a stable 15 cm distance from obstacles via
+                  HC-SR04 ultrasonic sensor.
                 </p>
               </a>
             </li>
 
-
             <li class="project-item active" data-filter-item data-category="projects">
-              <a href="#"
-                onclick="openModal(event, this)"
-                data-title="PCA on Drug Induced Autoimmunity Prediction"
+              <a href="#" onclick="openModal(event, this)" data-title="PCA on Drug Induced Autoimmunity Prediction"
                 data-image="./assets/images/pca_visualization.png"
                 data-description="Implementation of Principal Component Analysis (PCA) for dimensionality reduction on the Drug Induced Autoimmunity Prediction dataset, followed by Logistic Regression training."
                 data-details="
-                  <h4>Project Overview</h4>
-                  <p style='text-align: justify;'>
-                    This project focuses on implementing a <strong>dimensionality reduction algorithm</strong>—<strong>Principal Component Analysis (PCA)</strong>—to simplify complex data and improve the efficiency of model training. 
-                    The dataset used is the <strong>Drug Induced Autoimmunity Prediction</strong> dataset, which can be accessed from the 
-                    <a href='https://archive.ics.uci.edu/dataset/1104/drug_induced_autoimmunity_prediction' target='_blank' style='color:#5bc0de; text-decoration:underline;'>UCI Machine Learning Repository</a>.
-                  </p>
+  <h4>Project Overview</h4>
+  <p style='text-align: justify;'>
+    This project focuses on implementing a <strong>dimensionality reduction algorithm</strong>—<strong>Principal Component Analysis (PCA)</strong>—to simplify complex data and improve the efficiency of model training.
+    The dataset used is the <strong>Drug Induced Autoimmunity Prediction</strong> dataset, which can be accessed from the
+    <a href='https://archive.ics.uci.edu/dataset/1104/drug_induced_autoimmunity_prediction' target='_blank' style='color:#5bc0de; text-decoration:underline;'>UCI Machine Learning Repository</a>.
+  </p>
 
-                  <p style='text-align: justify;'>
-                    PCA was applied to extract the most significant components from high-dimensional data, thereby <strong>reducing redundancy</strong> and <strong>simplifying feature space</strong> while preserving essential variance. 
-                    This step helps in improving model interpretability and computational performance.
-                  </p>
+  <p style='text-align: justify;'>
+    PCA was applied to extract the most significant components from high-dimensional data, thereby <strong>reducing redundancy</strong> and <strong>simplifying feature space</strong> while preserving essential variance.
+    This step helps in improving model interpretability and computational performance.
+  </p>
 
-                  <p style='text-align: justify;'>
-                    After dimensionality reduction, a <strong>Logistic Regression model</strong> was trained on the transformed dataset to predict autoimmunity outcomes. 
-                    The resulting model achieved an accuracy of <strong>71.875%</strong>, highlighting the effectiveness of PCA in enhancing training efficiency without substantial loss of information.
-                  </p>
+  <p style='text-align: justify;'>
+    After dimensionality reduction, a <strong>Logistic Regression model</strong> was trained on the transformed dataset to predict autoimmunity outcomes.
+    The resulting model achieved an accuracy of <strong>71.875%</strong>, highlighting the effectiveness of PCA in enhancing training efficiency without substantial loss of information.
+  </p>
 
-                  <p style='margin-top: 1rem; text-align: justify;'>
-                    The source code and full implementation details are available on 
-                    <a href='https://github.com/thoriqpb/Principal-Component-Analysis/' target='_blank' style='color:#5bc0de; text-decoration:underline;'>GitHub Repository</a>.
-                  </p>
-                ">
+  <p style='margin-top: 1rem; text-align: justify;'>
+    The source code and full implementation details are available on
+    <a href='https://github.com/thoriqpb/Principal-Component-Analysis/' target='_blank' style='color:#5bc0de; text-decoration:underline;'>GitHub Repository</a>.
+  </p>
+  ">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-                  <img src="./assets/images/pca_visualization.png" alt="PCA on Drug Induced Autoimmunity Prediction" loading="lazy">
+                  <img src="./assets/images/pca_visualization.png" alt="PCA on Drug Induced Autoimmunity Prediction"
+                    loading="lazy">
                 </figure>
                 <h3 class="project-title">PCA on Drug Induced Autoimmunity Prediction</h3>
                 <p class="project-category">
-                  Applied Principal Component Analysis (PCA) for dimensionality reduction on a UCI dataset and trained a Logistic Regression model with 71.875% accuracy.
+                  Applied Principal Component Analysis (PCA) for dimensionality reduction on a UCI dataset and trained a
+                  Logistic Regression model with 71.875% accuracy.
                 </p>
               </a>
             </li>
 
             <li class="project-item active" data-filter-item data-category="activities">
-              <a href="#"
-                onclick="openModal(event, this)"
-                data-title="Led and Coordinated Student Research & Development"
-                data-image="./assets/images/tracer.jpg"
+              <a href="#" onclick="openModal(event, this)"
+                data-title="Led and Coordinated Student Research & Development" data-image="./assets/images/tracer.jpg"
                 data-description="Leadership and coordination of student research and innovation at TRIK Research and Development Center (TRACER)."
                 data-details="
-                  <h4>Activity Overview</h4>
-                  <p style='text-align: justify;'>
-                    As the coordinator at the <strong>TRIK Research and Development Center (TRACER)</strong>, I was responsible for <strong>leading and organizing multidisciplinary research projects</strong> involving students from various engineering and vocational backgrounds. 
-                    This role emphasized collaboration, mentorship, and innovation-driven learning.
-                  </p>
+  <h4>Activity Overview</h4>
+  <p style='text-align: justify;'>
+    As the coordinator at the <strong>TRIK Research and Development Center (TRACER)</strong>, I was responsible for <strong>leading and organizing multidisciplinary research projects</strong> involving students from various engineering and vocational backgrounds.
+    This role emphasized collaboration, mentorship, and innovation-driven learning.
+  </p>
 
-                  <p style='text-align: justify;'>
-                    My work included <strong>overseeing prototype development</strong>, managing research documentation, and ensuring effective communication among team members. 
-                    Through these activities, the center successfully fostered a culture of <strong>applied research</strong> and <strong>technological creativity</strong> among students.
-                  </p>
+  <p style='text-align: justify;'>
+    My work included <strong>overseeing prototype development</strong>, managing research documentation, and ensuring effective communication among team members.
+    Through these activities, the center successfully fostered a culture of <strong>applied research</strong> and <strong>technological creativity</strong> among students.
+  </p>
 
-                  <p style='text-align: justify;'>
-                    The projects conducted under TRACER ranged from embedded systems and automation to sustainable technology development, contributing to both <strong>academic growth</strong> and <strong>community impact</strong>.
-                  </p>
+  <p style='text-align: justify;'>
+    The projects conducted under TRACER ranged from embedded systems and automation to sustainable technology development, contributing to both <strong>academic growth</strong> and <strong>community impact</strong>.
+  </p>
 
-                  <p style='margin-top: 1rem; text-align: justify;'>
-                    Learn more about TRIK R&D activities through institutional highlights and student showcases.
-                  </p>
-                ">
+  <p style='margin-top: 1rem; text-align: justify;'>
+    Learn more about TRIK R&D activities through institutional highlights and student showcases.
+  </p>
+  ">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-                  <img src="./assets/images/tracer.jpg" alt="Leading TRIK Research and Development Center activities" loading="lazy">
+                  <img src="./assets/images/tracer.jpg" alt="Leading TRIK Research and Development Center activities"
+                    loading="lazy">
                 </figure>
                 <h3 class="project-title">Led and Coordinated Student Research & Development</h3>
                 <p class="project-category">
-                  Leadership at TRIK R&D Center (TRACER), coordinating multidisciplinary student innovation and applied research projects.
+                  Leadership at TRIK R&D Center (TRACER), coordinating multidisciplinary student innovation and applied
+                  research projects.
                 </p>
               </a>
             </li>
 
-
             <li class="project-item active" data-filter-item data-category="projects">
-              <a href="#"
-                onclick="openModal(event, this)"
-                data-title="Developing Leaf Meter Based on Computer Vision"
+              <a href="#" onclick="openModal(event, this)" data-title="Developing Leaf Meter Based on Computer Vision"
                 data-image="./assets/images/03.jpg"
                 data-description="Collaborative project developing a device for measuring leaf dimensions using computer vision technology."
                 data-details="
-                  <h4>Project Overview</h4>
-                  <p style='text-align: justify;'>
-                    The <strong>Leaf Meter</strong> project focused on designing and developing a system to measure leaf dimensions using <strong>computer vision</strong>. The device enables automated measurement and data collection, providing a practical tool for <strong>agricultural research and environmental monitoring</strong>.
-                  </p>
+  <h4>Project Overview</h4>
+  <p style='text-align: justify;'>
+    The <strong>Leaf Meter</strong> project focused on designing and developing a system to measure leaf dimensions using <strong>computer vision</strong>. The device enables automated measurement and data collection, providing a practical tool for <strong>agricultural research and environmental monitoring</strong>.
+  </p>
 
-                  <p style='text-align: justify;'>
-                    The project was a collaboration among students from the <strong>Department of Electrical Engineering</strong> and <strong>Informatics</strong>. The system utilized <strong>image processing algorithms</strong> for contour detection, calibration, and dimension estimation, integrated with a microcontroller-based processing unit.
-                  </p>
+  <p style='text-align: justify;'>
+    The project was a collaboration among students from the <strong>Department of Electrical Engineering</strong> and <strong>Informatics</strong>. The system utilized <strong>image processing algorithms</strong> for contour detection, calibration, and dimension estimation, integrated with a microcontroller-based processing unit.
+  </p>
 
-                  <p style='text-align: justify;'>
-                    Through this project, the team learned to apply <strong>OpenCV libraries</strong> for image analysis, optimize real-time processing, and integrate <strong>hardware-software communication</strong> effectively.
-                  </p>
+  <p style='text-align: justify;'>
+    Through this project, the team learned to apply <strong>OpenCV libraries</strong> for image analysis, optimize real-time processing, and integrate <strong>hardware-software communication</strong> effectively.
+  </p>
 
-                  <p style='margin-top: 1rem; text-align: justify;'>
-                    Explore the full project documentation and source code on 
-                    <a href='https://github.com/thoriqpb/Leaf-Meter' target='_blank' style='color:#5bc0de; text-decoration:underline;'>GitHub</a>.
-                  </p>
-                ">
+  <p style='margin-top: 1rem; text-align: justify;'>
+    Explore the full project documentation and source code on
+    <a href='https://github.com/thoriqpb/Leaf-Meter' target='_blank' style='color:#5bc0de; text-decoration:underline;'>GitHub</a>.
+  </p>
+  ">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
@@ -1357,38 +1194,36 @@
                 </figure>
                 <h3 class="project-title">Developing Leaf Meter Based on Computer Vision</h3>
                 <p class="project-category">
-                  Collaborated with fellow students from the Department of Electrical Engineering and Informatics to develop a device for measuring leaf dimensions using computer vision technology.
+                  Collaborated with fellow students from the Department of Electrical Engineering and Informatics to
+                  develop a device for measuring leaf dimensions using computer vision technology.
                 </p>
               </a>
             </li>
 
-
             <li class="project-item active" data-filter-item data-category="activities">
-              <a href="#"
-                onclick="openModal(event, this)"
-                data-title="Pionir Permadani 2024"
+              <a href="#" onclick="openModal(event, this)" data-title="Pionir Permadani 2024"
                 data-image="./assets/images/01.jpg"
                 data-description="Selected as a band performer at the 2024 Pionir Permadani event, showcasing creativity and collaboration."
                 data-details="
-                  <h4>Event Overview</h4>
-                  <p style='text-align: justify;'>
-                    Participated as a <strong>band performer</strong> in the <strong>Pionir Permadani 2024</strong> event, representing the university in a large-scale performance that emphasized <strong>creativity</strong>, <strong>teamwork</strong>, and <strong>musical collaboration</strong>.
-                  </p>
+  <h4>Event Overview</h4>
+  <p style='text-align: justify;'>
+    Participated as a <strong>band performer</strong> in the <strong>Pionir Permadani 2024</strong> event, representing the university in a large-scale performance that emphasized <strong>creativity</strong>, <strong>teamwork</strong>, and <strong>musical collaboration</strong>.
+  </p>
 
-                  <p style='text-align: justify;'>
-                    The performance featured a blend of original compositions and popular arrangements, engaging an audience of over <strong>300 participants</strong>. 
-                    The team worked closely across technical, artistic, and stage management divisions to deliver a seamless live show.
-                  </p>
+  <p style='text-align: justify;'>
+    The performance featured a blend of original compositions and popular arrangements, engaging an audience of over <strong>300 participants</strong>.
+    The team worked closely across technical, artistic, and stage management divisions to deliver a seamless live show.
+  </p>
 
-                  <p style='text-align: justify;'>
-                    This experience strengthened both <strong>leadership</strong> and <strong>coordination skills</strong>, highlighting the importance of preparation, adaptability, and unity in high-energy creative environments.
-                  </p>
+  <p style='text-align: justify;'>
+    This experience strengthened both <strong>leadership</strong> and <strong>coordination skills</strong>, highlighting the importance of preparation, adaptability, and unity in high-energy creative environments.
+  </p>
 
-                  <p style='margin-top: 1rem; text-align: justify;'>
-                    View highlights and media coverage on 
-                    <a href='https://www.instagram.com/p/C-FySq0yCBH/?img_index=5' target='_blank' style='color:#5bc0de; text-decoration:underline;'>Instagram</a>.
-                  </p>
-                ">
+  <p style='margin-top: 1rem; text-align: justify;'>
+    View highlights and media coverage on
+    <a href='https://www.instagram.com/p/C-FySq0yCBH/?img_index=5' target='_blank' style='color:#5bc0de; text-decoration:underline;'>Instagram</a>.
+  </p>
+  ">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
@@ -1397,26 +1232,25 @@
                 </figure>
                 <h3 class="project-title">Pionir Permadani 2024</h3>
                 <p class="project-category">
-                  Selected as a band talent to perform at the 2024 Pionir Permadani event, showcasing creativity and teamwork in a dynamic setting.
+                  Selected as a band talent to perform at the 2024 Pionir Permadani event, showcasing creativity and
+                  teamwork in a dynamic setting.
                 </p>
               </a>
             </li>
 
             <li class="project-item active" data-filter-item data-category="activities">
-              <a href="#"
-                onclick="openModal(event, this)"
-                data-title="TRIK Study Club"
+              <a href="#" onclick="openModal(event, this)" data-title="TRIK Study Club"
                 data-image="./assets/images/02.jpg"
                 data-description="Organized and facilitated collaborative study sessions for peers and junior students."
                 data-details="
-                  <h4>Activity Overview</h4>
-                  <p style='text-align: justify;'>
-                    The <strong>TRIK Study Club</strong> was an academic support initiative designed to assist students in preparing for <strong>midterm and final exams</strong>. I organized and facilitated <strong>group study sessions</strong> that emphasized peer-to-peer learning, collaborative problem solving, and conceptual understanding of core electrical and informatics topics.
-                  </p>
-                  <p style='text-align: justify;'>
-                    This activity helped strengthen communication, mentorship, and leadership skills while fostering a supportive and academically driven community within the TRIK Research and Development environment.
-                  </p>
-                ">
+  <h4>Activity Overview</h4>
+  <p style='text-align: justify;'>
+    The <strong>TRIK Study Club</strong> was an academic support initiative designed to assist students in preparing for <strong>midterm and final exams</strong>. I organized and facilitated <strong>group study sessions</strong> that emphasized peer-to-peer learning, collaborative problem solving, and conceptual understanding of core electrical and informatics topics.
+  </p>
+  <p style='text-align: justify;'>
+    This activity helped strengthen communication, mentorship, and leadership skills while fostering a supportive and academically driven community within the TRIK Research and Development environment.
+  </p>
+  ">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
@@ -1425,59 +1259,57 @@
                 </figure>
                 <h3 class="project-title">TRIK Study Club</h3>
                 <p class="project-category">
-                  Organized and facilitated study sessions for peers and junior students in preparation for midterm and final exams, promoting collaborative learning and academic success.
+                  Organized and facilitated study sessions for peers and junior students in preparation for midterm and
+                  final exams, promoting collaborative learning and academic success.
                 </p>
               </a>
             </li>
 
             <li class="project-item active" data-filter-item data-category="projects">
-              <a href="#"
-                onclick="openModal(event, this)"
-                data-title="3 Omni-Wheeled Robot with PS4 Controller"
+              <a href="#" onclick="openModal(event, this)" data-title="3 Omni-Wheeled Robot with PS4 Controller"
                 data-image="./assets/images/omni_robot.jpg"
                 data-description="Designed a Bluetooth-controlled omni-wheel robot using ESP32 and inverse kinematics."
                 data-details="
-                  <h4>Project Overview</h4>
-                  <p style='text-align: justify;'>
-                    The <strong>3 Omni-Wheeled Robot</strong> project involved building a compact, mobile platform capable of moving in any direction using <strong>three omni-directional wheels</strong>. The system was powered by an <strong>ESP32 microcontroller</strong> and <strong>IBT2 motor drivers</strong>, with motion control implemented through a <strong>PS4 Bluetooth controller</strong>.
-                  </p>
-                  <p style='text-align: justify;'>
-                    The robot’s movement was based on <strong>inverse kinematics equations</strong>, ensuring precise and smooth <strong>vector-based motion</strong> across multiple axes, even without encoders. This project served as a foundation for research in mobile robotics and control systems.
-                  </p>
-                  <p style='margin-top: 1rem; text-align: justify;'>
-                    Explore the full source code and documentation on 
-                    <a href='https://github.com/thoriqpb/3-Omni-Wheeled-Base' target='_blank' style='color:#5bc0de; text-decoration:underline;'>GitHub</a>.
-                  </p>
-                ">
+  <h4>Project Overview</h4>
+  <p style='text-align: justify;'>
+    The <strong>3 Omni-Wheeled Robot</strong> project involved building a compact, mobile platform capable of moving in any direction using <strong>three omni-directional wheels</strong>. The system was powered by an <strong>ESP32 microcontroller</strong> and <strong>IBT2 motor drivers</strong>, with motion control implemented through a <strong>PS4 Bluetooth controller</strong>.
+  </p>
+  <p style='text-align: justify;'>
+    The robot’s movement was based on <strong>inverse kinematics equations</strong>, ensuring precise and smooth <strong>vector-based motion</strong> across multiple axes, even without encoders. This project served as a foundation for research in mobile robotics and control systems.
+  </p>
+  <p style='margin-top: 1rem; text-align: justify;'>
+    Explore the full source code and documentation on
+    <a href='https://github.com/thoriqpb/3-Omni-Wheeled-Base' target='_blank' style='color:#5bc0de; text-decoration:underline;'>GitHub</a>.
+  </p>
+  ">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-                  <img src="./assets/images/omni_robot.jpg" alt="3 Omni-Wheeled Robot with PS4 Controller" loading="lazy">
+                  <img src="./assets/images/omni_robot.jpg" alt="3 Omni-Wheeled Robot with PS4 Controller"
+                    loading="lazy">
                 </figure>
                 <h3 class="project-title">3 Omni-Wheeled Robot with PS4 Controller</h3>
                 <p class="project-category">
-                  Built a Bluetooth-controlled omni-wheel robot using ESP32 and IBT2 drivers. Applied inverse kinematics for smooth vector-based motion without encoders.
+                  Built a Bluetooth-controlled omni-wheel robot using ESP32 and IBT2 drivers. Applied inverse kinematics
+                  for smooth vector-based motion without encoders.
                 </p>
               </a>
             </li>
 
-
             <li class="project-item active" data-filter-item data-category="projects">
-              <a href="#"
-                onclick="openModal(event, this)"
-                data-title="Real-Time Wounds’ Dimension Estimation"
+              <a href="#" onclick="openModal(event, this)" data-title="Real-Time Wounds’ Dimension Estimation"
                 data-image="./assets/images/04.jpg"
                 data-description="Developing a real-time wound dimension estimation tool using YOLOv8 and regression methods."
                 data-details="
-                  <h4>Project Overview</h4>
-                  <p style='text-align: justify;'>
-                    The <strong>Real-Time Wounds’ Dimension Estimation</strong> project is a <strong>faculty-led research initiative</strong> focused on medical image analysis. The system employs <strong>YOLOv8 object detection</strong> to identify wound regions and utilizes <strong>piecewise linear regression</strong> to accurately estimate their physical dimensions in real time.
-                  </p>
-                  <p style='text-align: justify;'>
-                    This research aims to support healthcare practitioners in <strong>automating wound measurement</strong>, improving assessment accuracy, and reducing manual workload in clinical settings.
-                  </p>
-                ">
+  <h4>Project Overview</h4>
+  <p style='text-align: justify;'>
+    The <strong>Real-Time Wounds’ Dimension Estimation</strong> project is a <strong>faculty-led research initiative</strong> focused on medical image analysis. The system employs <strong>YOLOv8 object detection</strong> to identify wound regions and utilizes <strong>piecewise linear regression</strong> to accurately estimate their physical dimensions in real time.
+  </p>
+  <p style='text-align: justify;'>
+    This research aims to support healthcare practitioners in <strong>automating wound measurement</strong>, improving assessment accuracy, and reducing manual workload in clinical settings.
+  </p>
+  ">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
@@ -1486,30 +1318,28 @@
                 </figure>
                 <h3 class="project-title">Real-Time Wounds’ Dimension Estimation</h3>
                 <p class="project-category">
-                  Involved in a faculty-led research project focused on developing a real-time wound dimension measurement tool using YOLOv8 and piecewise linear regression methods.
+                  Involved in a faculty-led research project focused on developing a real-time wound dimension
+                  measurement tool using YOLOv8 and piecewise linear regression methods.
                 </p>
               </a>
             </li>
 
             <li class="project-item active" data-filter-item data-category="projects">
-              <a href="#"
-                onclick="openModal(event, this)"
-                data-title="Developing Tic Tac Toe Game using C++"
+              <a href="#" onclick="openModal(event, this)" data-title="Developing Tic Tac Toe Game using C++"
                 data-image="./assets/images/tictactoe.png"
-                data-description="A simple Tic Tac Toe game developed collaboratively using C++."
-                data-details="
-                  <h4>Project Overview</h4>
-                  <p style='text-align: justify;'>
-                    The <strong>Tic Tac Toe Game</strong> was a collaborative programming project developed during the <strong>first year of study</strong> using <strong>C++</strong>. It served as a foundational exercise in <strong>logical thinking</strong>, <strong>problem-solving</strong>, and <strong>team collaboration</strong>.
-                  </p>
-                  <p style='text-align: justify;'>
-                    The game features basic input handling, turn-based gameplay, and win-condition checking — demonstrating a solid understanding of <strong>control structures</strong> and <strong>modular programming</strong>.
-                  </p>
-                  <p style='margin-top: 1rem; text-align: justify;'>
-                    Explore the source code on 
-                    <a href='https://github.com/thoriqpb/Tic-Tac-Toe' target='_blank' style='color:#5bc0de; text-decoration:underline;'>GitHub</a>.
-                  </p>
-                ">
+                data-description="A simple Tic Tac Toe game developed collaboratively using C++." data-details="
+  <h4>Project Overview</h4>
+  <p style='text-align: justify;'>
+    The <strong>Tic Tac Toe Game</strong> was a collaborative programming project developed during the <strong>first year of study</strong> using <strong>C++</strong>. It served as a foundational exercise in <strong>logical thinking</strong>, <strong>problem-solving</strong>, and <strong>team collaboration</strong>.
+  </p>
+  <p style='text-align: justify;'>
+    The game features basic input handling, turn-based gameplay, and win-condition checking — demonstrating a solid understanding of <strong>control structures</strong> and <strong>modular programming</strong>.
+  </p>
+  <p style='margin-top: 1rem; text-align: justify;'>
+    Explore the source code on
+    <a href='https://github.com/thoriqpb/Tic-Tac-Toe' target='_blank' style='color:#5bc0de; text-decoration:underline;'>GitHub</a>.
+  </p>
+  ">
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
@@ -1518,115 +1348,17 @@
                 </figure>
                 <h3 class="project-title">Developing Tic Tac Toe Game using C++</h3>
                 <p class="project-category">
-                  A simple Tic Tac Toe game developed with friends in freshman year using C++. It was a fun and collaborative way to learn programming basics and teamwork.
+                  A simple Tic Tac Toe game developed with friends in freshman year using C++. It was a fun and
+                  collaborative way to learn programming basics and teamwork.
                 </p>
               </a>
             </li>
-
-
-            <!-- <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
-                </figure>
-
-                <h3 class="project-title">DSM.</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">MetaSpark</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Summary</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Task Manager</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Arrival</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li> -->
 
           </ul>
 
         </section>
 
       </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
 
       <article class="blog" data-page="blog">
 
@@ -1658,9 +1390,11 @@
             </li>
 
             <li class="blog-post-item">
-              <a href="https://medium.com/@thoriqpb/membangun-karir-seperti-di-dunia-perkuliahan-58dff13764a3" target="_blank">
+              <a href="https://medium.com/@thoriqpb/membangun-karir-seperti-di-dunia-perkuliahan-58dff13764a3"
+                target="_blank">
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/membangunkarir.png" alt="Membangun karir seperti di dunia perkuliahan" loading="lazy">
+                  <img src="./assets/images/membangunkarir.png" alt="Membangun karir seperti di dunia perkuliahan"
+                    loading="lazy">
                 </figure>
                 <div class="blog-content">
                   <div class="blog-meta">
@@ -1677,7 +1411,8 @@
             </li>
 
             <li class="blog-post-item">
-              <a href="https://medium.com/@thoriqpb/applied-engineer-bachelor-behind-my-name-1a1f1eb80564" target="_blank">
+              <a href="https://medium.com/@thoriqpb/applied-engineer-bachelor-behind-my-name-1a1f1eb80564"
+                target="_blank">
                 <figure class="blog-banner-box">
                   <img src="./assets/images/inst.jpg" alt="Applied Engineer Bachelor Behind My Name" loading="lazy">
                 </figure>
@@ -1694,11 +1429,13 @@
                 </div>
               </a>
             </li>
-            
+
             <li class="blog-post-item">
-              <a href="https://thoriqpb.medium.com/the-peoples-anger-is-not-momentary-it-is-an-accumulation-88e53061188b" target="_blank">
+              <a href="https://thoriqpb.medium.com/the-peoples-anger-is-not-momentary-it-is-an-accumulation-88e53061188b"
+                target="_blank">
                 <figure class="blog-banner-box">
-                  <img src="./assets/images/dpr.png" alt="The People’s Anger Is Not Momentary, It Is an Accumulation" loading="lazy">
+                  <img src="./assets/images/dpr.png" alt="The People’s Anger Is Not Momentary, It Is an Accumulation"
+                    loading="lazy">
                 </figure>
                 <div class="blog-content">
                   <div class="blog-meta">
@@ -1708,7 +1445,8 @@
                   </div>
                   <h3 class="h3 blog-item-title">The People’s Anger Is Not Momentary, It Is an Accumulation</h3>
                   <p class="blog-text">
-                    today’s protests are not spontaneous. They are the voice of citizens who have endured too much, for too long.
+                    today’s protests are not spontaneous. They are the voice of citizens who have endured too much, for
+                    too long.
                   </p>
                 </div>
               </a>
@@ -1732,7 +1470,7 @@
                 </div>
               </a>
             </li>
-            
+
             <li class="blog-post-item">
               <a href="https://medium.com/@thoriqpb/a-decade-of-dreams-d6f9106f2315" target="_blank">
                 <figure class="blog-banner-box">
@@ -1746,14 +1484,16 @@
                   </div>
                   <h3 class="h3 blog-item-title">A Decade of Dreams</h3>
                   <p class="blog-text">
-                    What’s the purpose of doing all kinds of academic stuff? Starting from junior, middle, senior high school until...
+                    What’s the purpose of doing all kinds of academic stuff? Starting from junior, middle, senior high
+                    school until...
                   </p>
                 </div>
               </a>
             </li>
 
             <li class="blog-post-item">
-              <a href="https://medium.com/@thoriqpb/the-song-i-played-for-5-hours-straight-868b87b039ed" target="_blank">
+              <a href="https://medium.com/@thoriqpb/the-song-i-played-for-5-hours-straight-868b87b039ed"
+                target="_blank">
                 <figure class="blog-banner-box">
                   <img src="./assets/images/blog-2.jpg" alt="The Song I Played for 5 Hours Straight" loading="lazy">
                 </figure>
@@ -1791,7 +1531,8 @@
             </li>
 
             <li class="blog-post-item">
-              <a href="https://medium.com/@thoriqpb/im-afraid-where-is-the-light-will-lead-me-fa33c8809eb6" target="_blank">
+              <a href="https://medium.com/@thoriqpb/im-afraid-where-is-the-light-will-lead-me-fa33c8809eb6"
+                target="_blank">
                 <figure class="blog-banner-box">
                   <img src="./assets/images/blog-4.jpg" alt="I’m afraid where is the light will lead me" loading="lazy">
                 </figure>
@@ -1829,7 +1570,8 @@
             </li>
 
             <li class="blog-post-item">
-              <a href="https://thoriqpb.medium.com/leg-day-lost-wallet-and-a-lesson-learned-cdf2b1132a03" target="_blank">
+              <a href="https://thoriqpb.medium.com/leg-day-lost-wallet-and-a-lesson-learned-cdf2b1132a03"
+                target="_blank">
                 <figure class="blog-banner-box">
                   <img src="./assets/images/blog-6.jpg" alt="Leg Day, Lost Wallet, and a Lesson Learned" loading="lazy">
                 </figure>
@@ -1841,7 +1583,8 @@
                   </div>
                   <h3 class="h3 blog-item-title">Leg Day, Lost Wallet, and a Lesson Learned</h3>
                   <p class="blog-text">
-                    This evening started off like any other. I hit the gym for my usual leg day, tackling squats, leg curls, and calf raises...
+                    This evening started off like any other. I hit the gym for my usual leg day, tackling squats, leg
+                    curls, and calf raises...
                   </p>
                 </div>
               </a>
@@ -1852,32 +1595,28 @@
         </section>
 
       </article>
-      
+
     </div>
 
-  <!-- Resume Preview Modal -->
-  <div id="resumePreviewModal" class="resume-preview-modal">
-    <div class="resume-preview-content">
-      <div class="resume-preview-header">
-        <h3 class="resume-preview-title">Resume - Thoriq Putra Belligan</h3>
-        <div class="resume-preview-actions">
-          <!-- Update the href here to your actual PDF path -->
-          <a href="./assets/Thoriq_Resume.pdf" download class="preview-download-btn">
-            <ion-icon name="download-outline"></ion-icon> Download
-          </a>
-          <button class="preview-close-btn" onclick="closeResumePreview()">&times;</button>
+    <div id="resumePreviewModal" class="resume-preview-modal">
+      <div class="resume-preview-content">
+        <div class="resume-preview-header">
+          <h3 class="resume-preview-title">Resume - Thoriq Putra Belligan</h3>
+          <div class="resume-preview-actions">
+            <a href="./assets/Thoriq_Resume.pdf" download class="preview-download-btn">
+              <ion-icon name="download-outline"></ion-icon> Download
+            </a>
+            <button class="preview-close-btn" onclick="closeResumePreview()">&times;</button>
+          </div>
+        </div>
+        <div class="resume-preview-body">
+          <iframe src="./assets/Thoriq_Resume.pdf#toolbar=0" title="Resume Preview"></iframe>
         </div>
       </div>
-      <div class="resume-preview-body">
-        <!-- #toolbar=0 hides the default browser PDF controls for a cleaner look -->
-        <iframe src="./assets/Thoriq_Resume.pdf#toolbar=0" title="Resume Preview"></iframe>
-      </div>
     </div>
-  </div>
 
   </main>
 
-  <!-- Shared Modal -->
   <div id="customModal" class="custom-modal">
     <div class="modal-content">
       <span class="close-btn" onclick="closeModal()">&times;</span>
@@ -1888,10 +1627,9 @@
     </div>
   </div>
 
-  <!-- === Resume Popup Modal === -->
   <div id="resumeModal" class="resume-modal">
     <div class="resume-modal-content">
-      
+
       <div class="resume-modal-header">
         <h3 class="resume-modal-title">Media</h3>
         <span class="resume-close-btn">&times;</span>
@@ -1907,9 +1645,8 @@
     </div>
   </div>
 
-  <!-- Place this script after your main content, before </body> -->
   <script>
-    (function () {
+    (function() {
       const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
       let vantaEffect = null;
 
@@ -1927,9 +1664,7 @@
           minWidth: 200.00,
           scale: 1.00,
           scaleMobile: 1.00,
-          // Dark mode: bright amber on near-black teal
-          // Light mode: darker amber on soft teal-white
-          color:           isDark ? 0xff9a2e : 0xc0721a,
+          color: isDark ? 0xff9a2e : 0xc0721a,
           backgroundColor: isDark ? 0x090b0b : 0xf2f6f7,
           spacing: 15.00
         });
@@ -1941,15 +1676,14 @@
   </script>
 
   <!--
-    - custom js link
-  -->
+- custom js link
+-->
   <script src="./assets/js/script.js"></script>
   <!--
-    - ionicon linkasdasdasd
-  -->
+- ionicon link
+-->
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-  <!-- 100% privacy-first analytics -->
   <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
 
 </body>
