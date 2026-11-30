@@ -1,8 +1,8 @@
 # Thoriq Putra Belligan — Portfolio
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-ff9a2e?style=for-the-badge)](https://thoriqpb.is-a.dev/)
-[![GitHub Stars](https://img.shields.io/github/stars/thoriqpb/github.io?style=social)](https://github.com/thoriqpb/github.io/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/thoriqpb/github.io?style=social)](https://github.com/thoriqpb/github.io/network/members)
+[![GitHub Stars](https://img.shields.io/github/stars/thoriqpb/thoriqpb.github.io?style=social)](https://github.com/thoriqpb/thoriqpb.github.io/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/thoriqpb/thoriqpb.github.io?style=social)](https://github.com/thoriqpb/thoriqpb.github.io/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Personal portfolio website of **Thoriq Putra Belligan** (thoriqpb) — Instrumentation & Control Engineering student at **Universitas Gadjah Mada** (GPA 3.85/4.00), ESDM Level 3 certified electrical technician. Specializing in robotics, automation, control systems, and embedded systems.
@@ -85,8 +85,8 @@ portfolio/
 ### Local Development
 ```bash
 # Clone the repository
-git clone https://github.com/thoriqpb/github.io.git
-cd github.io/portfolio
+git clone https://github.com/thoriqpb/thoriqpb.github.io.git
+cd thoriqpb.github.io/portfolio
 
 # Serve locally (any static server)
 # Python 3
